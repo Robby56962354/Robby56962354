@@ -71,7 +71,7 @@ public class RobbysWorld {
 ## 🕷️ Chapter 0x01: The Bite
 > *Every hero has an origin story. Mine involves a semicolon and 3 hours of my life I'm never getting back.*
 
-```bash
+```console
 rob@neighborhood:~$ whoami
 Robby // friendly neighborhood tech tinkerer, part-time bug exterminator, full-time bug creator
 
@@ -95,7 +95,7 @@ rob@neighborhood:~$ systemctl status rob
 ## 🏠 Chapter 0x02: The Lair
 > *Peter has a tiny room in Queens. I have a tiling window manager. Same energy.*
 
-```bash
+```console
 rob@neighborhood:~$ fastfetch
    OS ........ Arch Linux (btw)
    WM ........ Hyprland
