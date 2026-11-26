@@ -32,9 +32,9 @@
 ```
 
 </td>
-<td valign="middle" align="center">
+<td valign="middle">
 
-<img src="https://media.giphy.com/media/HZMTEoz9K9Mxa/giphy.gif" height="160" alt="Neon Spidey" />
+<p align="center"><img src="https://media.giphy.com/media/HZMTEoz9K9Mxa/giphy.gif" height="160" alt="Neon Spidey" /></p>
 
 ```java
 public class RobbysWorld {
