@@ -1,5 +1,3 @@
-<div align="center">
-
 ```text
                                        ^_1|1]_]~~??_il,
                                    ^?fucn([I     '^;l+??_~I^
@@ -47,6 +45,8 @@ public class RobbysWorld {
     }
 }
 ```
+
+<div align="center">
 
 **Your friendly neighborhood tech tinkerer.**
 *My spider-sense only tingles when production is down. So, constantly.*
