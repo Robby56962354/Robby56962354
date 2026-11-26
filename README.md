@@ -34,8 +34,6 @@
 </td>
 <td valign="middle">
 
-<p align="center"><img src="https://media.giphy.com/media/HZMTEoz9K9Mxa/giphy.gif" height="160" alt="Neon Spidey" /></p>
-
 ```java
 public class RobbysWorld {
   public static void main(String[] a) {
