@@ -11,7 +11,7 @@
 
 <table>
 <tr>
-<td valign="middle">
+<td valign="top">
 
 ```text
                         .:--:.........
@@ -37,12 +37,27 @@
 ```
 
 </td>
-<td valign="middle">
+<td valign="top">
 
 ```java
+// RobbysWorld.java
+// with great power comes great
+// responsibility. and NullPointerExceptions.
+
 public class RobbysWorld {
+
+  static String name  = "Rob";
+  static String os    = "Arch (btw)";
+  static String wm    = "Hyprland";
+  static int    sleep = 0;
+
   public static void main(String[] a) {
     System.out.println("Hello, RobbysWorld!");
+    while (coffee()) {
+      build("NexusSpace");
+      mod("Minecraft");
+    }
+    // TODO: touch grass
   }
 }
 ```
