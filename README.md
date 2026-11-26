@@ -1,3 +1,13 @@
+<div align="center">
+
+<img src="https://media.giphy.com/media/31Y22kCDoXB9MHuEyD/giphy.gif" width="100%" alt="Spider-Verse mask" />
+
+</div>
+
+<table>
+<tr>
+<td valign="middle">
+
 ```text
                         .:--:.........
                      -==-:.           ....
@@ -19,26 +29,35 @@
 =====-----::::.. .:::.........          .::::..:. ..::------
 ---:-:::::::::::..   ...       .....--::::::::=-...:::::::::
 ----:::::....::::.......::::::...::.--::------=-...:::::::::
-
-                   > Hello, RobbysWorld!
 ```
+
+</td>
+<td valign="middle" align="center">
+
+<img src="https://media.giphy.com/media/HZMTEoz9K9Mxa/giphy.gif" height="160" alt="Neon Spidey" />
 
 ```java
 public class RobbysWorld {
-    public static void main(String[] args) {
-        System.out.println("Hello, RobbysWorld!");
-    }
+  public static void main(String[] a) {
+    System.out.println("Hello, RobbysWorld!");
+  }
 }
 ```
 
+</td>
+</tr>
+</table>
+
 <div align="center">
 
-**Your friendly neighborhood tech tinkerer.**
+**Your friendly neighborhood tech tinkerer.**<br>
 *My spider-sense only tingles when production is down. So, constantly.*
 
 </div>
 
 ---
+
+## 🕷️ About Me
 
 ```bash
 rob@neighborhood:~$ whoami
@@ -52,13 +71,6 @@ rob@neighborhood:~$ cat about.txt
 > Modeling 3D stuff in Blender that absolutely nobody asked for
 > With great power comes great responsibility. I have sudo. Pray for us.
 
-rob@neighborhood:~$ fastfetch
-   OS ........ Arch Linux (btw)
-   WM ........ Hyprland
-   Theme ..... custom Spider-Man rice, red & black, no Venom allowed
-   Dotfiles .. with great power comes great config files
-   Uptime .... longer than my will to live on a Monday
-
 rob@neighborhood:~$ systemctl status rob
 ● rob.service - Human, allegedly
    Active: active (running) since way too early
@@ -67,12 +79,17 @@ rob@neighborhood:~$ systemctl status rob
    [WARN]   sleep.service ................... not found
    [FAIL]   social_life.dll ................. missing, reinstall? (y/n)
    [FAIL]   uncle_ben.exe ................... stopped responding. permanently.
+```
 
-rob@neighborhood:~$ git log --oneline -4
-a1b2c3d fix: fixed the bug
-d4e5f6a fix: fixed the fix
-b7c8d9e fix: please work
-e0f1a2b revert: everything. we don't talk about this.
+## 🖥️ My Setup
+
+```bash
+rob@neighborhood:~$ fastfetch
+   OS ........ Arch Linux (btw)
+   WM ........ Hyprland
+   Theme ..... custom Spider-Man rice, red & black, no Venom allowed
+   Dotfiles .. with great power comes great config files
+   Uptime .... longer than my will to live on a Monday
 ```
 
 ## 🧰 Web-Shooters (aka my stack)
@@ -89,22 +106,28 @@ e0f1a2b revert: everything. we don't talk about this.
   <img src="https://img.shields.io/badge/Hyprland-0d0d0d?style=for-the-badge&logo=hyprland&logoColor=white" alt="Hyprland" />
 </p>
 
-## 🕷️ Things I Built (and Didn't Break. Yet.)
+## 🚀 Things I Built (and Didn't Break. Yet.)
 
-| Project | What it does |
-|---|---|
-| **NexusSpace** | Notes app with automation. Your notes, but they actually do stuff. Unlike me before coffee. |
-| **Minecraft Mods** | Java mods for Minecraft. Creepers were already explosive, I just made it worse. |
-| **Spider-Rice** | My Arch + Hyprland setup in Spider-Man style. Took 40 hours. Saves me 3 seconds a day. Worth it. |
+<img src="https://media.giphy.com/media/OCqWD6mIrcMQl5YQUB/giphy.gif" align="right" width="180" alt="Spidey at the computer" />
+
+- **NexusSpace**: Notes app with automation. Your notes, but they actually do stuff. Unlike me before coffee.
+- **Minecraft Mods**: Java mods for Minecraft. Creepers were already explosive, I just made it worse.
+- **Spider-Rice**: My Arch + Hyprland setup in Spider-Man style. Took 40 hours. Saves me 3 seconds a day. Worth it.
+
+<br clear="right" />
 
 ## 🕸️ Current Missions
 
+<img src="https://media.giphy.com/media/xT1Ra2XnbLVCNYOCCA/giphy.gif" align="right" width="240" alt="Spidey hanging upside down" />
+
 - [x] Teach AI to do my job
 - [x] Convince myself that's "automation" and not "replacing myself"
-- [ ] Render a Blender scene before the heat death of the universe
 - [ ] Finish a Minecraft mod without it crashing the whole game
+- [ ] Render a Blender scene before the heat death of the universe
 - [ ] Center a div on the first try
 - [ ] Touch grass (scheduled for v2.0, likely deprecated)
+
+<br clear="right" />
 
 ## ⚠️ Known Side Effects of Working With Me
 
@@ -115,7 +138,7 @@ e0f1a2b revert: everything. we don't talk about this.
 | "It works on my machine" | My machine | Ship my machine |
 | Sudden fear of `rm -rf` | Experience | Therapy (not included) |
 
-## 📡 Signal the Bat- uh, Spider-Signal
+## 📡 Spider-Signal
 
 <p>
   <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/X-0d0d0d?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
@@ -124,6 +147,8 @@ e0f1a2b revert: everything. we don't talk about this.
 ---
 
 <div align="center">
+
+<img src="https://media.giphy.com/media/koVkbt7V9tuMw/giphy.gif" width="160" alt="Spidey dancing" />
 
 *If my code ever becomes self-aware, please tell it I was nice to it.*
 
