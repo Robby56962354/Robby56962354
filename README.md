@@ -2,6 +2,11 @@
 
 <img src="https://media.giphy.com/media/31Y22kCDoXB9MHuEyD/giphy.gif" width="100%" alt="Spider-Verse mask" />
 
+### 🕸️ RobbysWorld: The Story So Far
+*A tech tinkerer gets bitten by a radioactive bug. Not the cool kind. The software kind.*
+
+`Chapter 0x01: The Bite` · `0x02: The Lair` · `0x03: Web-Shooters` · `0x04: Missions` · `0x05: Open Cases` · `0x06: Collateral Damage` · `0x07: Spider-Signal`
+
 </div>
 
 <table>
@@ -46,40 +51,34 @@ public class RobbysWorld {
 </tr>
 </table>
 
-<div align="center">
+<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
 
-**Your friendly neighborhood tech tinkerer.**<br>
-*My spider-sense only tingles when production is down. So, constantly.*
-
-</div>
-
----
-
-## 🕷️ About Me
+## 🕷️ Chapter 0x01: The Bite
+> *Every hero has an origin story. Mine involves a semicolon and 3 hours of my life I'm never getting back.*
 
 ```bash
 rob@neighborhood:~$ whoami
-Robby // tech tinkerer, part-time bug exterminator, full-time bug creator
+Robby // friendly neighborhood tech tinkerer, part-time bug exterminator, full-time bug creator
 
-rob@neighborhood:~$ cat about.txt
-> Building NexusSpace: a notes app that automates the boring stuff, so I don't have to
-> Writing Minecraft mods in Java (yes, that creeper was my fault)
+rob@neighborhood:~$ cat origin.txt
+> Got bitten by the coding bug. Side effects: no sleep, too many side projects
 > Python and JavaScript at 2 a.m. like a responsible adult
 > Making AI write my code ("prompt engineering", look it up)
 > Modeling 3D stuff in Blender that absolutely nobody asked for
-> With great power comes great responsibility. I have sudo. Pray for us.
 
 rob@neighborhood:~$ systemctl status rob
 ● rob.service - Human, allegedly
    Active: active (running) since way too early
-   Memory: 98% used by browser tabs
    [ OK ]   coffee.service .................. running
    [WARN]   sleep.service ................... not found
    [FAIL]   social_life.dll ................. missing, reinstall? (y/n)
    [FAIL]   uncle_ben.exe ................... stopped responding. permanently.
 ```
 
-## 🖥️ My Setup
+<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+
+## 🏠 Chapter 0x02: The Lair
+> *Peter has a tiny room in Queens. I have a tiling window manager. Same energy.*
 
 ```bash
 rob@neighborhood:~$ fastfetch
@@ -90,21 +89,27 @@ rob@neighborhood:~$ fastfetch
    Uptime .... longer than my will to live on a Monday
 ```
 
-## 🧰 Web-Shooters (aka my stack)
+<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+
+## 🧰 Chapter 0x03: Web-Shooters
+> *Peter built his own web-shooters. I built mine out of these:*
 
 <p>
-  <img src="https://img.shields.io/badge/Java-0d0d0d?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-0d0d0d?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0d0d0d?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Claude-0d0d0d?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Blender-0d0d0d?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
-  <img src="https://img.shields.io/badge/Arch_Linux-0d0d0d?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux" />
-  <img src="https://img.shields.io/badge/Hyprland-0d0d0d?style=for-the-badge&logo=hyprland&logoColor=white" alt="Hyprland" />
+  <img src="https://img.shields.io/badge/Java-0d0d0d?style=for-the-badge&logo=openjdk&logoColor=e11d2e" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=e11d2e" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=e11d2e" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-0d0d0d?style=for-the-badge&logo=html5&logoColor=e11d2e" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0d0d0d?style=for-the-badge&logo=css&logoColor=e11d2e" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Claude-0d0d0d?style=for-the-badge&logo=claude&logoColor=e11d2e" alt="Claude" />
+  <img src="https://img.shields.io/badge/Blender-0d0d0d?style=for-the-badge&logo=blender&logoColor=e11d2e" alt="Blender" />
+  <img src="https://img.shields.io/badge/Arch_Linux-0d0d0d?style=for-the-badge&logo=archlinux&logoColor=e11d2e" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/Hyprland-0d0d0d?style=for-the-badge&logo=hyprland&logoColor=e11d2e" alt="Hyprland" />
 </p>
 
-## 🚀 Things I Built (and Didn't Break. Yet.)
+<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+
+## 🚀 Chapter 0x04: Missions Completed
+> *Things I built (and didn't break. Yet.)*
 
 <img src="https://media.giphy.com/media/OCqWD6mIrcMQl5YQUB/giphy.gif" align="right" width="180" alt="Spidey at the computer" />
 
@@ -114,7 +119,10 @@ rob@neighborhood:~$ fastfetch
 
 <br clear="right" />
 
-## 🕸️ Current Missions
+<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+
+## 🕸️ Chapter 0x05: Open Cases
+> *Crime never sleeps. Neither do I, apparently.*
 
 <img src="https://media.giphy.com/media/xT1Ra2XnbLVCNYOCCA/giphy.gif" align="right" width="240" alt="Spidey hanging upside down" />
 
@@ -127,7 +135,10 @@ rob@neighborhood:~$ fastfetch
 
 <br clear="right" />
 
-## ⚠️ Known Side Effects of Working With Me
+<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+
+## ⚠️ Chapter 0x06: Collateral Damage
+> *With great power comes great responsibility. With my code comes this:*
 
 | Symptom | Cause | Fix |
 |---|---|---|
@@ -136,20 +147,27 @@ rob@neighborhood:~$ fastfetch
 | "It works on my machine" | My machine | Ship my machine |
 | Sudden fear of `rm -rf` | Experience | Therapy (not included) |
 
-## 📡 Spider-Signal
+<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+
+## 📡 Chapter 0x07: Spider-Signal
+> *Need a friendly neighborhood dev? Fire the signal.*
 
 <p>
-  <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/X-0d0d0d?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/X-0d0d0d?style=for-the-badge&logo=x&logoColor=e11d2e" alt="X" /></a>
 </p>
 
----
+<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
 
 <div align="center">
+
+### 🎬 Post-Credits Scene
 
 <img src="https://media.giphy.com/media/koVkbt7V9tuMw/giphy.gif" width="160" alt="Spidey dancing" />
 
 *If my code ever becomes self-aware, please tell it I was nice to it.*
 
 `while (alive) { code(); break_things(); fix_things(); }` // no exit condition. relatable.
+
+**To be continued...** 🕷️
 
 </div>

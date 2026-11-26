@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="40" viewBox="0 0 900 40">
+  <defs>
+    <linearGradient id="t" x1="0" x2="1">
+      <stop offset="0" stop-color="#e11d2e" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#e11d2e"/>
+      <stop offset="1" stop-color="#e11d2e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 20 Q225 26 430 20 M470 20 Q675 14 900 20" stroke="url(#t)" stroke-width="2" fill="none">
+    <animate attributeName="stroke-dasharray" values="0 900;900 0" dur="2.5s" fill="freeze"/>
+  </path>
+  <g transform="translate(450 20)" stroke="#e11d2e" stroke-width="1.6" fill="none">
+    <line x1="0" y1="-20" x2="0" y2="-7"/>
+    <path d="M-4 -3 L-11 -8 L-14 -3 M-4 0 L-12 1 M-4 3 L-11 8 L-14 12 M4 -3 L11 -8 L14 -3 M4 0 L12 1 M4 3 L11 8 L14 12"/>
+    <ellipse cx="0" cy="0" rx="4.5" ry="6" fill="#e11d2e"/>
+    <circle cx="0" cy="-8" r="2.6" fill="#e11d2e"/>
+  </g>
+</svg>
