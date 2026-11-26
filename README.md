@@ -76,10 +76,10 @@ rob@neighborhood:~$ whoami
 Robby // friendly neighborhood tech tinkerer, part-time bug exterminator, full-time bug creator
 
 rob@neighborhood:~$ cat origin.txt
-> Got bitten by the coding bug. Side effects: no sleep, too many side projects
-> Python and JavaScript at 2 a.m. like a responsible adult
-> Making AI write my code ("prompt engineering", look it up)
-> Modeling 3D stuff in Blender that absolutely nobody asked for
+» Got bitten by the coding bug. Side effects: no sleep, too many side projects
+» Python and JavaScript at 2 a.m. like a responsible adult
+» Making AI write my code ("prompt engineering", look it up)
+» Modeling 3D stuff in Blender that absolutely nobody asked for
 
 rob@neighborhood:~$ systemctl status rob
 ● rob.service - Human, allegedly
