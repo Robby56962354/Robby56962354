@@ -11,36 +11,36 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top"><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" />
 
 ```text
-                     .:-:........
-                  -==-:          ...
-                :+-.    ..:.::...    .:
-              :=+    ...::-+=:::::.    :
-            .-==-   .... ....     ...
-            :=--    .  ::-=======-  ..  :
-            .--:     -++++o##%##*--==.  .
-           :::-:   .-=-::::=o@%-:---*.  -
-          :::::-: .+o##%####o*+=*o###+  -
-         .-:..:::  -+**+=-:.      ..:...::
-         :.:....:                       ::
-         .:.......                      ::
-           :. .....                    .:
-          :*+.  . .                   ..=-.
-          +o+=:.                       .++*+-
-      ..::=***++=:. .                  .==++*+..
-  .:----=:::-==+o++-::.             .:::--:::=:----
-=====----:::.. .::........        .::::.:. ..:-----
----:-:::::::::..  ...      ....--:::::::-...:::::::
-----::::....:::......:::::...:.--:-------...:::::::
+                   .:-:........
+                -==-:          ...
+              :+-.    ..:.::...    .:
+            :=+    ...::-+=:::::.    :
+          .-==-   .... ....     ...
+          :=--    .  ::-=======-  ..  :
+          .--:     -++++o##%##*--==.  .
+         :::-:   .-=-::::=o@%-:---*.  -
+        :::::-: .+o##%####o*+=*o###+  -
+       .-:..:::  -+**+=-:.      ..:...::
+       :.:....:                       ::
+       .:.......                      ::
+         :. .....                    .:
+        :*+.  . .                   ..=-.
+        +o+=:.                       .++*+-
+    ..::=***++=:. .                  .==++*+..
+.:----=:::-==+o++-::.             .:::--:::=:---
+===----:::.. .::........        .::::.:. ..:----
+-:-:::::::::..  ...      ....--:::::::-...::::::
+--::::....:::......:::::...:.--:-------...::::::
 ```
 
 </td>
 <td width="50%" valign="top">
 
 ```java
-// RobbysWorld.java                                
+// RobbysWorld.java
 // great power, great responsibility.
 
 public class RobbysWorld {
@@ -110,7 +110,7 @@ rob@neighborhood:~$ fastfetch
 
 <table width="100%">
 <tr>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Java-0d0d0d?style=for-the-badge&logo=openjdk&logoColor=e11d2e" alt="Java" /></td>
+<td align="center" width="25%"><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /><img src="https://img.shields.io/badge/Java-0d0d0d?style=for-the-badge&logo=openjdk&logoColor=e11d2e" alt="Java" /></td>
 <td align="center" width="25%"><img src="https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=e11d2e" alt="Python" /></td>
 <td align="center" width="25%"><img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=e11d2e" alt="JavaScript" /></td>
 <td align="center" width="25%"><img src="https://img.shields.io/badge/HTML5-0d0d0d?style=for-the-badge&logo=html5&logoColor=e11d2e" alt="HTML5" /></td>
@@ -204,12 +204,33 @@ Blender        1% [..............................]
 ## ⚠️ Chapter 0x06: Collateral Damage
 > *With great power comes great responsibility. With my code comes this:*
 
-| Symptom | Cause | Fix |
-|---|---|---|
-| Code works, nobody knows why | Me | Don't touch it. Ever. |
-| Code breaks, nobody knows why | Also me | `git blame` and then pretend you didn't see |
-| "It works on my machine" | My machine | Ship my machine |
-| Sudden fear of `rm -rf` | Experience | Therapy (not included) |
+<table width="100%">
+<tr>
+<th width="33%"><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" />Symptom</th>
+<th width="33%">Cause</th>
+<th width="33%">Fix</th>
+</tr>
+<tr>
+<td align="center">Code works, nobody knows why</td>
+<td align="center">Me</td>
+<td align="center">Don't touch it. Ever.</td>
+</tr>
+<tr>
+<td align="center">Code breaks, nobody knows why</td>
+<td align="center">Also me</td>
+<td align="center"><code>git blame</code> and then pretend you didn't see</td>
+</tr>
+<tr>
+<td align="center">"It works on my machine"</td>
+<td align="center">My machine</td>
+<td align="center">Ship my machine</td>
+</tr>
+<tr>
+<td align="center">Sudden fear of <code>rm -rf</code></td>
+<td align="center">Experience</td>
+<td align="center">Therapy (not included)</td>
+</tr>
+</table>
 
 <p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
 
