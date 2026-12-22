@@ -17,7 +17,7 @@
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/portrait.svg" width="100%" alt="Animated ASCII portrait of Robby in a hood and mask" />
+<img src="assets/portrait-v2.svg" width="100%" alt="Animated ASCII portrait of Robby in a hood and mask" />
 
 </td>
 <td width="50%" valign="top">
