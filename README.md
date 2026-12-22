@@ -11,34 +11,13 @@
 
 <table width="100%">
 <tr>
-<th width="50%"><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /><code>robby.txt</code></th>
+<th width="50%"><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /><code>robby.exe</code></th>
 <th width="50%"><code>RobbysWorld.java</code></th>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-```text
-                .:-:........
-             -==-:          ...
-           :+-.    ..:.::...    .:
-         :=+    ...::-+=:::::.    :
-       .-==-   .... ....     ...
-       :=--    .  ::-=======-  ..  :
-       .--:     -++++o##%##*--==.  .
-      :::-:   .-=-::::=o@%-:---*.  -
-     :::::-: .+o##%####o*+=*o###+  -
-    .-:..:::  -+**+=-:.      ..:...::
-    :.:....:                       ::
-    .:.......                      ::
-      :. .....                    .:
-     :*+.  . .                   ..=-.
-     +o+=:.                       .++*+-
- ..::=***++=:. .                  .==++*+.
----=:::-==+o++-::.             .:::--:::=:
-----:::.. .::........        .::::.:. ..:-
-:::::::::..  ...      ....--:::::::-...:::
-:::....:::......:::::...:.--:-------...:::
-```
+<img src="assets/portrait.svg" width="100%" alt="Animated ASCII portrait of Robby in a hood and mask" />
 
 </td>
 <td width="50%" valign="top">
