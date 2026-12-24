@@ -247,11 +247,13 @@
   <a href="https://de.pinterest.com/Roberto_Senchiu/"><img src="https://img.shields.io/badge/Pinterest-0d0d0d?style=for-the-badge&logo=pinterest&logoColor=e11d2e" alt="Pinterest" /></a>
 </p>
 
-<p align="center">
-  <a href="https://open.spotify.com/playlist/4XSHCAqySlzRQJOLOVw01r"><img src="assets/playlist-spiderman.svg" height="38" alt="Spotify playlist: SpiderMan Brand New Day Style" /></a>
-  <a href="https://open.spotify.com/playlist/4rB2zPxMAy04nivJ2vuRVs"><img src="assets/playlist-no-enemies.svg" height="38" alt="Spotify playlist: You have no enemies" /></a>
-  <a href="https://open.spotify.com/playlist/19vV2UzhqDz6cLph5G0c6p"><img src="assets/playlist-lonely.svg" height="38" alt="Spotify playlist: I am so lonely." /></a>
-</p>
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="https://open.spotify.com/playlist/4XSHCAqySlzRQJOLOVw01r"><img src="assets/playlist-card-spiderman.svg" width="100%" alt="Spotify playlist: SpiderMan Brand New Day Style, 1,600+ saves" /></a></td>
+    <td width="33%" align="center"><a href="https://open.spotify.com/playlist/4rB2zPxMAy04nivJ2vuRVs"><img src="assets/playlist-card-enemies.svg" width="100%" alt="Spotify playlist: You have no enemies, 50,000+ saves" /></a></td>
+    <td width="33%" align="center"><a href="https://open.spotify.com/playlist/19vV2UzhqDz6cLph5G0c6p"><img src="assets/playlist-card-lonely.svg" width="100%" alt="Spotify playlist: I am so lonely., 1,500+ saves" /></a></td>
+  </tr>
+</table>
 
 <p align="center">
   <picture>
