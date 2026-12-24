@@ -31,8 +31,13 @@
   </picture>
 </p>
 
-## 🕷️ Chapter 0x01: The Bite
-> *Every hero has an origin story. Mine is a missing semicolon, a 3-hour stack trace, and the lie "I'll fix it tomorrow".*
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bite-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/bite-light.svg" />
+    <img src="assets/bite-dark.svg" width="100%" alt="Chapter 0x01 The Bite as Java code" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
