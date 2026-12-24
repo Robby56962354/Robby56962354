@@ -101,8 +101,6 @@
 - **Minecraft Mods**: Java mods for Minecraft. Creepers were already explosive, I just made it worse.
 - **Spider-Rice**: My Hyprland setup in Spider-Man style. Took 40 hours. Saves me 3 seconds a day. Worth it.
 
-<p align="center"><img src="assets/missions.gif" width="200" height="200" alt="Spidey at the computer" /></p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/red-armor-glitch-dark.gif" />
@@ -157,8 +155,6 @@
 - [ ] Render a Blender scene before the heat death of the universe
 - [ ] Center a div on the first try
 - [ ] Touch grass (scheduled for v2.0, likely deprecated)
-
-<p align="center"><img src="assets/cases.gif" width="200" height="200" alt="Spidey hanging upside down" /></p>
 
 <p align="center">
   <picture>
@@ -225,8 +221,6 @@
 <div align="center">
 
 ### 🎬 Post-Credits Scene
-
-<img src="assets/credits.gif" width="200" height="200" alt="Spidey dancing" />
 
 *If my code ever becomes self-aware, please tell it I was nice to it.*
 
