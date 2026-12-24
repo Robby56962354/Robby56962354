@@ -205,6 +205,10 @@
   </picture>
 </p>
 
+<p align="center">
+  <img src="assets/meanwhile-universe.png" width="78%" alt="Meanwhile in another another universe..." />
+</p>
+
 <div align="center">
 
 ### 🎬 Post-Credits Scene
