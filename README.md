@@ -122,7 +122,13 @@ rob@neighborhood:~$ fastfetch
 ## 🤖 AI Line Edits
 > *How much I build with AI. Snapshot from the Cursor dashboard.*
 
-<p align="center"><img src="assets/ai-line-edits.svg" width="100%" alt="AI line edits: 79,403, Stand 24.12.2026" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ai-line-edits-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/ai-line-edits-light.svg" />
+    <img src="assets/ai-line-edits-light.svg" width="100%" alt="AI line edits: 79,403, Stand 24.12.2026" />
+  </picture>
+</p>
 
 <p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
 
