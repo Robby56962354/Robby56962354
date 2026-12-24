@@ -1,11 +1,6 @@
 <div align="center">
 
-<img src="assets/header-geeked.png" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked" />
-
-### 🕸️ RobbysWorld: The Story So Far
-*A tech tinkerer gets bitten by a radioactive bug. Not the cool kind. The software kind.*
-
-`0x01 Bite` · `0x02 Lair` · `0x03 Web-Shooters` · `0x04 Missions` · `0x05 Cases` · `0x06 Damage` · `0x07 Signal`
+<img src="assets/header-meme-fotos.gif" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked, shown as several photos" />
 
 </div>
 
