@@ -1,12 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1180" height="381" viewBox="0 0 1180 381" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
 <text x="22" y="44" fill="#1a1a1a" font-size="22">AI line edits</text>
 <text x="22" y="84" fill="#1a1a1a" font-size="36" font-weight="600">79,403</text>
-<rect x="1096" y="22" width="62" height="36" rx="8" fill="#161616"/>
-<text x="1127.0" y="46" fill="#b0b0b0" font-size="16" text-anchor="middle">Agent</text>
-<rect x="1040" y="22" width="48" height="36" rx="8" fill="#161616"/>
-<text x="1064.0" y="46" fill="#b0b0b0" font-size="16" text-anchor="middle">Tab</text>
-<rect x="988" y="22" width="44" height="36" rx="8" fill="#3a1216"/>
-<text x="1010.0" y="46" fill="#f2f2f2" font-size="16" text-anchor="middle">All</text>
 <text x="37" y="108" fill="#3a3a3a" font-size="15">Dec</text>
 <text x="125" y="108" fill="#3a3a3a" font-size="15">Jan</text>
 <text x="213" y="108" fill="#3a3a3a" font-size="15">Feb</text>
