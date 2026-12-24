@@ -4,30 +4,6 @@
 
 </div>
 
-<table width="100%">
-<tr>
-<th width="50%"><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /><code>robby.exe</code></th>
-<th width="50%"><code>RobbysWorld.java</code></th>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="assets/portrait-v5.svg" width="100%" alt="Animated ASCII portrait of Robby in a hood and mask" />
-
-</td>
-<td width="50%" valign="top">
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/code-java-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/code-java-light.svg" />
-    <img src="assets/code-java-dark.svg" width="100%" alt="RobbysWorld.java" />
-  </picture>
-</p>
-
-</td>
-</tr>
-</table>
 
 <p align="center">
   <picture>
@@ -205,6 +181,33 @@
 <p align="center">
   <img src="assets/meanwhile-universe.png" width="78%" alt="Meanwhile in another another universe..." />
 </p>
+
+<table width="100%">
+<tr>
+<th width="50%"><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /><code>robby.exe</code></th>
+<th width="50%"><code>RobbysWorld.java</code></th>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/portrait-v5.svg" width="100%" alt="Animated ASCII portrait of Robby in a hood and mask" />
+
+</td>
+<td width="50%" valign="top">
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/code-java-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/code-java-light.svg" />
+    <img src="assets/code-java-dark.svg" width="100%" alt="RobbysWorld.java" />
+  </picture>
+</p>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>made by this idiot</sub></p>
 
 <div align="center">
 
