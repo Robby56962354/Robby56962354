@@ -102,11 +102,13 @@
 </p>
 
 ## 🚀 Chapter 0x04: Missions Completed
-> *Things I built. The bugs are limited-edition.*
-
-- **NexusSpace**: Notes app with automation. It remembers things. I opened it to remember why I opened it.
-- **Minecraft Mods**: Java mods for Minecraft. Creepers were already explosive. I added a changelog and called it a feature.
-- **Spider-Rice**: My Hyprland setup in Spider-Man style. Took 40 hours. Saves me 3 seconds a day. ROI arrives sometime after the heat death of my SSD.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/missions-completed-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/missions-completed-light.svg" />
+    <img src="assets/missions-completed-light.svg" width="100%" alt="Chapter 0x04 Missions Completed as Java code" />
+  </picture>
+</p>
 
 
 <p align="center">
