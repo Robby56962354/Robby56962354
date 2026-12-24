@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header-wohnung-party.gif" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked, shown as several party photos in his apartment" />
+<img src="assets/header-wohnung-party-mehr.gif" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked, shown as several party photos in his apartment" />
 
 </div>
 
@@ -34,7 +34,7 @@
 </p>
 
 ## 🕷️ Chapter 0x01: The Bite
-> *Every hero has an origin story. Mine involves a semicolon and 3 hours of my life I'm never getting back.*
+> *Every hero has an origin story. Mine is a missing semicolon, a 3-hour stack trace, and the lie "I'll fix it tomorrow".*
 
 <p align="center">
   <img src="assets/code-origin.svg" width="100%" alt="whoami, origin.txt and systemctl status rob" />
@@ -49,7 +49,7 @@
 </p>
 
 ## 🏠 Chapter 0x02: The Lair
-> *Peter has a tiny room in Queens. I have a tiling window manager. Same energy.*
+> *Peter has a tiny room in Queens. I have a tiling window manager and 47 config files. Same energy, worse posture.*
 
 <p align="center">
   <img src="assets/code-lair.svg" width="100%" alt="fastfetch" />
@@ -64,7 +64,7 @@
 </p>
 
 ## 🧰 Chapter 0x03: Web-Shooters
-> *Peter built his own web-shooters. I built mine out of these:*
+> *Peter built his own web-shooters. I built mine out of these, then googled how to center them:*
 
 <table width="100%">
 <tr>
@@ -90,11 +90,11 @@
 </p>
 
 ## 🚀 Chapter 0x04: Missions Completed
-> *Things I built (and didn't break. Yet.)*
+> *Things I built. The bugs are limited-edition.*
 
-- **NexusSpace**: Notes app with automation. Your notes, but they actually do stuff. Unlike me before coffee.
-- **Minecraft Mods**: Java mods for Minecraft. Creepers were already explosive, I just made it worse.
-- **Spider-Rice**: My Hyprland setup in Spider-Man style. Took 40 hours. Saves me 3 seconds a day. Worth it.
+- **NexusSpace**: Notes app with automation. It remembers things. I opened it to remember why I opened it.
+- **Minecraft Mods**: Java mods for Minecraft. Creepers were already explosive. I added a changelog and called it a feature.
+- **Spider-Rice**: My Hyprland setup in Spider-Man style. Took 40 hours. Saves me 3 seconds a day. ROI arrives sometime after the heat death of my SSD.
 
 
 <p align="center">
@@ -124,7 +124,7 @@
 </p>
 
 ## 📊 Bonus Level: Skill Progress
-> *XP gained slowly, one commit at a time.*
+> *XP gained slowly, one commit at a time. Most of it is `fix typo`.*
 
 <p align="center">
   <picture>
@@ -143,13 +143,14 @@
 </p>
 
 ## 🕸️ Chapter 0x05: Open Cases
-> *Crime never sleeps. Neither do I, apparently.*
+> *Crime never sleeps. Neither do I. We have a group chat called `TODO`.*
 
 - [x] Teach AI to do my job
 - [x] Convince myself that's "automation" and not "replacing myself"
-- [ ] Finish a Minecraft mod without it crashing the whole game
+- [ ] Finish a Minecraft mod without taking the JVM with it
 - [ ] Render a Blender scene before the heat death of the universe
 - [ ] Center a div on the first try
+- [ ] Read the error message before changing random lines
 - [ ] Touch grass (scheduled for v2.0, likely deprecated)
 
 
@@ -162,7 +163,7 @@
 </p>
 
 ## ⚠️ Chapter 0x06: Collateral Damage
-> *With great power comes great responsibility. With my code comes this:*
+> *With great power comes great responsibility. With my code comes a postmortem nobody wants to read:*
 
 <table width="100%">
 <tr>
@@ -178,17 +179,22 @@
 <tr>
 <td align="center">Code breaks, nobody knows why</td>
 <td align="center">Also me</td>
-<td align="center"><code>git blame</code> and then pretend you didn't see</td>
+<td align="center"><code>git blame</code>, then quietly realize it was my commit</td>
 </tr>
 <tr>
 <td align="center">"It works on my machine"</td>
 <td align="center">My machine</td>
-<td align="center">Ship my machine</td>
+<td align="center">Ship my machine. Charge extra for the cables.</td>
 </tr>
 <tr>
 <td align="center">Sudden fear of <code>rm -rf</code></td>
 <td align="center">Experience</td>
 <td align="center">Therapy (not included)</td>
+</tr>
+<tr>
+<td align="center">Fixed it by restarting</td>
+<td align="center">Cosmic rays, allegedly</td>
+<td align="center">Don't write that in the postmortem</td>
 </tr>
 </table>
 
@@ -201,7 +207,7 @@
 </p>
 
 ## 📡 Chapter 0x07: Spider-Signal
-> *Need a friendly neighborhood dev? Fire the signal.*
+> *Need a friendly neighborhood dev? Fire the signal. Response time: after this compile. Maybe.*
 
 <p align="center">
   <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/X-0d0d0d?style=for-the-badge&logo=x&logoColor=e11d2e" alt="X" /></a>
@@ -220,10 +226,10 @@
 ### 🎬 Post-Credits Scene
 
 
-*If my code ever becomes self-aware, please tell it I was nice to it.*
+*If my code ever becomes self-aware, please tell it the tests were only a suggestion.*
 
-`while (alive) { code(); break_things(); fix_things(); }` // no exit condition. relatable.
+`while (alive) { code(); break_things(); fix_things(); }` // no exit condition. stack overflow is a personality.
 
-**To be continued...** 🕷️
+**To be continued...** or segfaulted. We'll see. 🕷️
 
 </div>
