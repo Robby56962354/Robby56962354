@@ -91,8 +91,13 @@
   </picture>
 </p>
 
-## 🏠 Chapter 0x02: The Lair
-> *Peter has a tiny room in Queens. I have a tiling window manager and 47 config files. Same energy, worse posture.*
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/code-lair-title-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/code-lair-title-light.svg" />
+    <img src="assets/code-lair-title-dark.svg" width="100%" alt="Chapter 0x02 The Lair as Java code" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -110,23 +115,17 @@
   </picture>
 </p>
 
-## 🧰 Chapter 0x03: Web-Shooters
-> *Peter built his own web-shooters. I built mine out of these, then googled how to center them:*
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/web-shooters-title-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/web-shooters-title-light.svg" />
+    <img src="assets/web-shooters-title-dark.svg" width="100%" alt="Chapter 0x03 Web-Shooters as Java code" />
+  </picture>
+</p>
 
-<table width="100%">
-<tr>
-<td align="center" width="25%"><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /><img src="https://img.shields.io/badge/Java-0d0d0d?style=for-the-badge&logo=openjdk&logoColor=e11d2e" alt="Java" /></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=e11d2e" alt="Python" /></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=e11d2e" alt="JavaScript" /></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/HTML5-0d0d0d?style=for-the-badge&logo=html5&logoColor=e11d2e" alt="HTML5" /></td>
-</tr>
-<tr>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/CSS3-0d0d0d?style=for-the-badge&logo=css&logoColor=e11d2e" alt="CSS3" /></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Blender-0d0d0d?style=for-the-badge&logo=blender&logoColor=e11d2e" alt="Blender" /></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Hyprland-0d0d0d?style=for-the-badge&logo=hyprland&logoColor=e11d2e" alt="Hyprland" /></td>
-<td align="center" width="25%"><img src="https://img.shields.io/badge/Git-0d0d0d?style=for-the-badge&logo=git&logoColor=e11d2e" alt="Git" /></td>
-</tr>
-</table>
+<p align="center">
+  <img src="assets/skill-badges.svg" width="100%" alt="Skills: Python, JavaScript, Java, C++, Rust, Swift, HTML5, CSS3, Netlify, Git, Cursor, Zsh/Shell, Obsidian, Hyprland, Server-Setup, Raspberry Pi, Arch Linux, Kali Linux, macOS, Robotics, Claude, AI Agents, ChatGPT, Grok, OpenClaw, Grok Bots, Gemini, Photoshop, Canva, Picsart, Lightroom, Blender" />
+</p>
 
 <p align="center">
   <picture>
@@ -136,7 +135,6 @@
   </picture>
 </p>
 
-## 🚀 Chapter 0x04: Missions Completed
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/missions-completed-dark.svg" />
@@ -154,7 +152,13 @@
   </picture>
 </p>
 
-## 🤖 AI Line Edits
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ai-line-edits-title-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/ai-line-edits-title-light.svg" />
+    <img src="assets/ai-line-edits-title-dark.svg" width="100%" alt="AI Line Edits as Java code" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -172,8 +176,13 @@
   </picture>
 </p>
 
-## 📊 Bonus Level: Skill Progress
-> *XP gained slowly, one commit at a time. Most of it is `fix typo`.*
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/skill-progress-title-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/skill-progress-title-light.svg" />
+    <img src="assets/skill-progress-title-dark.svg" width="100%" alt="Bonus Level Skill Progress as Java code" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -224,11 +233,18 @@
   </picture>
 </p>
 
-## 📡 Chapter 0x07: Spider-Signal
-> *Need a friendly neighborhood dev? Fire the signal. Response time: after this compile. Maybe.*
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/spider-signal-title-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/spider-signal-title-light.svg" />
+    <img src="assets/spider-signal-title-dark.svg" width="100%" alt="Chapter 0x07 Spider-Signal as Java code" />
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/X-0d0d0d?style=for-the-badge&logo=x&logoColor=e11d2e" alt="X" /></a>
+  <a href="https://www.instagram.com/roberto.senchiu/"><img src="https://img.shields.io/badge/Instagram-0d0d0d?style=for-the-badge&logo=instagram&logoColor=e11d2e" alt="Instagram" /></a>
+  <a href="https://de.pinterest.com/Roberto_Senchiu/"><img src="https://img.shields.io/badge/Pinterest-0d0d0d?style=for-the-badge&logo=pinterest&logoColor=e11d2e" alt="Pinterest" /></a>
 </p>
 
 <p align="center">
