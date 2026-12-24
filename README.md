@@ -57,9 +57,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-chart-thin-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/contribution-chart-thin-light.png" />
-    <img src="assets/contribution-chart-thin-dark.png" width="620" alt="GitHub contributions as a thin candlestick chart" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-chart-nobg-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/contribution-chart-nobg-light.png" />
+    <img src="assets/contribution-chart-nobg-dark.png" width="620" alt="GitHub contributions as a thin candlestick chart" />
   </picture>
 </p>
 
