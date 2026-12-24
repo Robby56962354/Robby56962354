@@ -18,7 +18,11 @@
 <td width="50%" valign="top">
 
 <p align="center">
-  <img src="assets/code-java.svg" width="100%" alt="RobbysWorld.java" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/code-java-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/code-java-light.svg" />
+    <img src="assets/code-java-dark.svg" width="100%" alt="RobbysWorld.java" />
+  </picture>
 </p>
 
 </td>
@@ -37,7 +41,11 @@
 > *Every hero has an origin story. Mine is a missing semicolon, a 3-hour stack trace, and the lie "I'll fix it tomorrow".*
 
 <p align="center">
-  <img src="assets/code-origin.svg" width="100%" alt="whoami, origin.txt and systemctl status rob" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/code-origin-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/code-origin-light.svg" />
+    <img src="assets/code-origin-dark.svg" width="100%" alt="whoami, origin.txt and systemctl status rob" />
+  </picture>
 </p>
 
 <p align="center">
@@ -52,7 +60,11 @@
 > *Peter has a tiny room in Queens. I have a tiling window manager and 47 config files. Same energy, worse posture.*
 
 <p align="center">
-  <img src="assets/code-lair.svg" width="100%" alt="fastfetch" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/code-lair-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/code-lair-light.svg" />
+    <img src="assets/code-lair-dark.svg" width="100%" alt="fastfetch" />
+  </picture>
 </p>
 
 <p align="center">
