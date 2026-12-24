@@ -154,16 +154,13 @@
   </picture>
 </p>
 
-## 🕸️ Chapter 0x05: Open Cases
-> *Crime never sleeps. Neither do I. We have a group chat called `TODO`.*
-
-- [x] Teach AI to do my job
-- [x] Convince myself that's "automation" and not "replacing myself"
-- [ ] Finish a Minecraft mod without taking the JVM with it
-- [ ] Render a Blender scene before the heat death of the universe
-- [ ] Center a div on the first try
-- [ ] Read the error message before changing random lines
-- [ ] Touch grass (scheduled for v2.0, likely deprecated)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/open-cases-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/open-cases-light.svg" />
+    <img src="assets/open-cases-light.svg" width="100%" alt="Chapter 0x05 Open Cases as Java code" />
+  </picture>
+</p>
 
 
 <p align="center">
