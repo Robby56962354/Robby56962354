@@ -124,7 +124,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/skill-badges.svg" width="100%" alt="Skills: Python, JavaScript, Java, C++, Rust, Swift, HTML5, CSS3, Netlify, Git, Cursor, Zsh/Shell, Obsidian, Hyprland, Server-Setup, Raspberry Pi, Arch Linux, Kali Linux, macOS, Robotics, Claude, AI Agents, ChatGPT, Grok, OpenClaw, Grok Bots, Gemini, Photoshop, Canva, Picsart, Lightroom, Blender" />
+  <img src="assets/skill-badges.svg" width="100%" alt="Skills: Python, JavaScript, Java, C++, Rust, Swift, HTML5, CSS3, Netlify, Git, Cursor, Zsh/Shell, Obsidian, Hyprland, Server-Setup, Raspberry Pi, Arch Linux, Kali Linux, macOS, Robotics, Claude, AI Agents, ChatGPT, Grok, OpenClaw, Grok Bots, Gemini, Photoshop, Canva, Picsart, Lightroom, Premiere Pro, Adobe Express, After Effects, Blender" />
 </p>
 
 <p align="center">
@@ -245,6 +245,12 @@
   <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/X-0d0d0d?style=for-the-badge&logo=x&logoColor=e11d2e" alt="X" /></a>
   <a href="https://www.instagram.com/roberto.senchiu/"><img src="https://img.shields.io/badge/Instagram-0d0d0d?style=for-the-badge&logo=instagram&logoColor=e11d2e" alt="Instagram" /></a>
   <a href="https://de.pinterest.com/Roberto_Senchiu/"><img src="https://img.shields.io/badge/Pinterest-0d0d0d?style=for-the-badge&logo=pinterest&logoColor=e11d2e" alt="Pinterest" /></a>
+</p>
+
+<p align="center">
+  <a href="https://open.spotify.com/playlist/4XSHCAqySlzRQJOLOVw01r"><img src="assets/playlist-spiderman.svg" height="46" alt="Spotify playlist: SpiderMan Brand New Day Style" /></a>
+  <a href="https://open.spotify.com/playlist/4rB2zPxMAy04nivJ2vuRVs"><img src="assets/playlist-no-enemies.svg" height="46" alt="Spotify playlist: You have no enemies" /></a>
+  <a href="https://open.spotify.com/playlist/19vV2UzhqDz6cLph5G0c6p"><img src="assets/playlist-lonely.svg" height="46" alt="Spotify playlist: I am so lonely." /></a>
 </p>
 
 <p align="center">
