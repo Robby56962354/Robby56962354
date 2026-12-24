@@ -120,7 +120,6 @@ rob@neighborhood:~$ fastfetch
 <p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
 
 ## 🤖 AI Line Edits
-> *How much I build with AI. Snapshot from the Cursor dashboard.*
 
 <p align="center">
   <picture>
