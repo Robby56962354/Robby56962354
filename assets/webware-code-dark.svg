@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="260" viewBox="0 0 1600 260">
+<text x="22" y="36" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">public class </tspan><tspan fill="#f5f5f5">Webware </tspan><tspan fill="#f5f5f5">{</tspan></text>
+<text x="22" y="64" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#8d8d8d">  // My own system. Built on Arch Linux, held together by spite and config files.</tspan></text>
+<text x="22" y="92" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#8d8d8d">  // Spidey runs locally on the GPU. The windows hang on a thread. Literally.</tspan></text>
+<text x="22" y="120" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#8d8d8d">  // Still 1.5.0 Alpha. Release 2027. The bugs showed up early and brought friends.</tspan></text>
+<text x="22" y="148" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">  String </tspan><tspan fill="#f5f5f5">system  </tspan><tspan fill="#f5f5f5">= </tspan><tspan fill="#e11d2e">"Robby's Arch Linux"</tspan><tspan fill="#f5f5f5">;</tspan></text>
+<text x="22" y="176" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">  String </tspan><tspan fill="#f5f5f5">status  </tspan><tspan fill="#f5f5f5">= </tspan><tspan fill="#e11d2e">"1.5.0 Alpha"</tspan><tspan fill="#f5f5f5">;</tspan></text>
+<text x="22" y="204" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">  String </tspan><tspan fill="#f5f5f5">release </tspan><tspan fill="#f5f5f5">= </tspan><tspan fill="#e11d2e">"2027"</tspan><tspan fill="#f5f5f5">;</tspan></text>
+<text x="22" y="232" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#f5f5f5">}</tspan></text>
+</svg>

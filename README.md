@@ -55,11 +55,17 @@
   </picture>
 </p>
 
+<div align="center">
+
+<img src="assets/arch-system-webware.gif" width="100%" alt="Robby's Arch system, Webware 1.5.0 Alpha, release 2027" />
+
+</div>
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-chart-nobg-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/contribution-chart-nobg-light.png" />
-    <img src="assets/contribution-chart-nobg-dark.png" width="620" alt="GitHub contributions as a thin candlestick chart" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/webware-code-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/webware-code-light.svg" />
+    <img src="assets/webware-code-dark.svg" width="100%" alt="public class Webware, Robby's own system, 1.5.0 Alpha, release 2027" />
   </picture>
 </p>
 
