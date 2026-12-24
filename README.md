@@ -174,41 +174,13 @@
   </picture>
 </p>
 
-## ⚠️ Chapter 0x06: Collateral Damage
-> *With great power comes great responsibility. With my code comes a postmortem nobody wants to read:*
-
-<table width="100%">
-<tr>
-<th width="33%"><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" />Symptom</th>
-<th width="33%">Cause</th>
-<th width="33%">Fix</th>
-</tr>
-<tr>
-<td align="center">Code works, nobody knows why</td>
-<td align="center">Me</td>
-<td align="center">Don't touch it. Ever.</td>
-</tr>
-<tr>
-<td align="center">Code breaks, nobody knows why</td>
-<td align="center">Also me</td>
-<td align="center"><code>git blame</code>, then quietly realize it was my commit</td>
-</tr>
-<tr>
-<td align="center">"It works on my machine"</td>
-<td align="center">My machine</td>
-<td align="center">Ship my machine. Charge extra for the cables.</td>
-</tr>
-<tr>
-<td align="center">Sudden fear of <code>rm -rf</code></td>
-<td align="center">Experience</td>
-<td align="center">Therapy (not included)</td>
-</tr>
-<tr>
-<td align="center">Fixed it by restarting</td>
-<td align="center">Cosmic rays, allegedly</td>
-<td align="center">Don't write that in the postmortem</td>
-</tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/collateral-damage-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/collateral-damage-light.svg" />
+    <img src="assets/collateral-damage-light.svg" width="100%" alt="Chapter 0x06 Collateral Damage as Java code" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -247,5 +219,5 @@
 </div>
 
 <p align="center">
-  <img src="assets/pizza-not-geeked.png" width="100%" alt="Low-poly Spider-Man crouching over a pizza box, shirt says I'm Not Geeked with Geeked crossed out" />
+  <img src="assets/pizza-not-geeked.png" width="360" alt="Low-poly Spider-Man crouching over a pizza box, shirt says I'm Not Geeked with Geeked crossed out" />
 </p>
