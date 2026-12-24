@@ -245,3 +245,7 @@
 **To be continued...** or segfaulted. We'll see. 🕷️
 
 </div>
+
+<p align="center">
+  <img src="assets/pizza-not-geeked.png" width="100%" alt="Low-poly Spider-Man crouching over a pizza box, shirt says I'm Not Geeked with Geeked crossed out" />
+</p>
