@@ -119,6 +119,13 @@ rob@neighborhood:~$ fastfetch
 
 <p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
 
+## 🤖 AI Line Edits
+> *How much I build with AI. Snapshot from the Cursor dashboard.*
+
+<p align="center"><img src="assets/ai-line-edits.svg" width="100%" alt="AI line edits: 79,403, Stand 24.12.2026" /></p>
+
+<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+
 ## 📊 Bonus Level: Skill Progress
 > *XP gained slowly, one commit at a time.*
 
