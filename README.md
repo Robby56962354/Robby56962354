@@ -49,7 +49,13 @@ public class RobbysWorld {
 </tr>
 </table>
 
-<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/red-armor-glitch-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/red-armor-glitch-light.gif" />
+    <img src="assets/red-armor-glitch-light.gif" width="100%" alt="red armor line" />
+  </picture>
+</p>
 
 ## 🕷️ Chapter 0x01: The Bite
 > *Every hero has an origin story. Mine involves a semicolon and 3 hours of my life I'm never getting back.*
@@ -73,7 +79,13 @@ rob@neighborhood:~$ systemctl status rob
    [FAIL]   uncle_ben.exe ................... stopped responding. permanently.
 ```
 
-<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/red-armor-glitch-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/red-armor-glitch-light.gif" />
+    <img src="assets/red-armor-glitch-light.gif" width="100%" alt="red armor line" />
+  </picture>
+</p>
 
 ## 🏠 Chapter 0x02: The Lair
 > *Peter has a tiny room in Queens. I have a tiling window manager. Same energy.*
@@ -86,7 +98,13 @@ rob@neighborhood:~$ fastfetch
    Uptime .... longer than my will to live on a Monday
 ```
 
-<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/red-armor-glitch-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/red-armor-glitch-light.gif" />
+    <img src="assets/red-armor-glitch-light.gif" width="100%" alt="red armor line" />
+  </picture>
+</p>
 
 ## 🧰 Chapter 0x03: Web-Shooters
 > *Peter built his own web-shooters. I built mine out of these:*
@@ -106,7 +124,13 @@ rob@neighborhood:~$ fastfetch
 </tr>
 </table>
 
-<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/red-armor-glitch-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/red-armor-glitch-light.gif" />
+    <img src="assets/red-armor-glitch-light.gif" width="100%" alt="red armor line" />
+  </picture>
+</p>
 
 ## 🚀 Chapter 0x04: Missions Completed
 > *Things I built (and didn't break. Yet.)*
@@ -117,7 +141,13 @@ rob@neighborhood:~$ fastfetch
 
 <p align="center"><img src="assets/missions.gif" width="200" height="200" alt="Spidey at the computer" /></p>
 
-<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/red-armor-glitch-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/red-armor-glitch-light.gif" />
+    <img src="assets/red-armor-glitch-light.gif" width="100%" alt="red armor line" />
+  </picture>
+</p>
 
 ## 🤖 AI Line Edits
 
@@ -129,7 +159,13 @@ rob@neighborhood:~$ fastfetch
   </picture>
 </p>
 
-<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/red-armor-glitch-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/red-armor-glitch-light.gif" />
+    <img src="assets/red-armor-glitch-light.gif" width="100%" alt="red armor line" />
+  </picture>
+</p>
 
 ## 📊 Bonus Level: Skill Progress
 > *XP gained slowly, one commit at a time.*
@@ -180,7 +216,13 @@ Lightroom     50% [###############...............]
 Blender        1% [..............................]
 ```
 
-<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/red-armor-glitch-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/red-armor-glitch-light.gif" />
+    <img src="assets/red-armor-glitch-light.gif" width="100%" alt="red armor line" />
+  </picture>
+</p>
 
 ## 🕸️ Chapter 0x05: Open Cases
 > *Crime never sleeps. Neither do I, apparently.*
@@ -194,7 +236,13 @@ Blender        1% [..............................]
 
 <p align="center"><img src="assets/cases.gif" width="200" height="200" alt="Spidey hanging upside down" /></p>
 
-<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/red-armor-glitch-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/red-armor-glitch-light.gif" />
+    <img src="assets/red-armor-glitch-light.gif" width="100%" alt="red armor line" />
+  </picture>
+</p>
 
 ## ⚠️ Chapter 0x06: Collateral Damage
 > *With great power comes great responsibility. With my code comes this:*
@@ -227,7 +275,13 @@ Blender        1% [..............................]
 </tr>
 </table>
 
-<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/red-armor-glitch-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/red-armor-glitch-light.gif" />
+    <img src="assets/red-armor-glitch-light.gif" width="100%" alt="red armor line" />
+  </picture>
+</p>
 
 ## 📡 Chapter 0x07: Spider-Signal
 > *Need a friendly neighborhood dev? Fire the signal.*
@@ -236,7 +290,13 @@ Blender        1% [..............................]
   <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/X-0d0d0d?style=for-the-badge&logo=x&logoColor=e11d2e" alt="X" /></a>
 </p>
 
-<p align="center"><img src="assets/red-thread.svg" width="100%" alt="red thread" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/red-armor-glitch-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/red-armor-glitch-light.gif" />
+    <img src="assets/red-armor-glitch-light.gif" width="100%" alt="red armor line" />
+  </picture>
+</p>
 
 <div align="center">
 
