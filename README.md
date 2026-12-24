@@ -22,28 +22,9 @@
 </td>
 <td width="50%" valign="top">
 
-```java
-// RobbysWorld.java
-// great power, great responsibility.
-
-public class RobbysWorld {
-
-  static String name  = "Rob";
-  static String os    = "Arch Linux";
-  static String wm    = "Hyprland";
-  static int    sleep = 0;
-
-  public static void main(String[] a) {
-    System.out.println(
-      "Hello, RobbysWorld!");
-    while (coffee()) {
-      build("NexusSpace");
-      mod("Minecraft");
-    }
-    // TODO: touch grass
-  }
-}
-```
+<p align="center">
+  <img src="assets/code-java.svg" width="100%" alt="RobbysWorld.java" />
+</p>
 
 </td>
 </tr>
@@ -60,24 +41,9 @@ public class RobbysWorld {
 ## 🕷️ Chapter 0x01: The Bite
 > *Every hero has an origin story. Mine involves a semicolon and 3 hours of my life I'm never getting back.*
 
-```console
-rob@neighborhood:~$ whoami
-Robby // friendly neighborhood tech tinkerer, part-time bug exterminator, full-time bug creator
-
-rob@neighborhood:~$ cat origin.txt
-» Got bitten by the coding bug. Side effects: no sleep, too many side projects
-» Python and JavaScript at 2 a.m. like a responsible adult
-» Making AI write my code ("prompt engineering", look it up)
-» Modeling 3D stuff in Blender that absolutely nobody asked for
-
-rob@neighborhood:~$ systemctl status rob
-● rob.service - Human, allegedly
-   Active: active (running) since way too early
-   [ OK ]   coffee.service .................. running
-   [WARN]   sleep.service ................... not found
-   [FAIL]   social_life.dll ................. missing, reinstall? (y/n)
-   [FAIL]   uncle_ben.exe ................... stopped responding. permanently.
-```
+<p align="center">
+  <img src="assets/code-origin.svg" width="100%" alt="whoami, origin.txt and systemctl status rob" />
+</p>
 
 <p align="center">
   <picture>
@@ -90,13 +56,9 @@ rob@neighborhood:~$ systemctl status rob
 ## 🏠 Chapter 0x02: The Lair
 > *Peter has a tiny room in Queens. I have a tiling window manager. Same energy.*
 
-```console
-rob@neighborhood:~$ fastfetch
-   WM ........ Hyprland
-   Theme ..... custom Spider-Man rice, red & black, no Venom allowed
-   Dotfiles .. with great power comes great config files
-   Uptime .... longer than my will to live on a Monday
-```
+<p align="center">
+  <img src="assets/code-lair.svg" width="100%" alt="fastfetch" />
+</p>
 
 <p align="center">
   <picture>
