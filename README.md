@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.gif" width="100%" alt="Spider-Verse mask" />
+<img src="assets/header-geeked.png" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked" />
 
 ### 🕸️ RobbysWorld: The Story So Far
 *A tech tinkerer gets bitten by a radioactive bug. Not the cool kind. The software kind.*
