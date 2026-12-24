@@ -1,38 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="408" viewBox="0 0 1600 408">
-<text x="22" y="34" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">public class </tspan><tspan fill="#141414">CollateralDamage </tspan><tspan fill="#141414">{</tspan></text>
-<text x="22" y="62" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#5c5c5c">// Chapter 0x06</tspan></text>
-<text x="22" y="86" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#5c5c5c">// With great power comes great responsibility.</tspan></text>
-<text x="22" y="110" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#5c5c5c">// With my code comes a postmortem nobody wants to read.</tspan></text>
-<text x="22" y="146" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">static final String[][] </tspan><tspan fill="#e11d2e">TABLE </tspan><tspan fill="#141414">= {</tspan></text>
-<text x="82" y="176" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#5c5c5c">Symptom</tspan></text>
-<text x="434" y="176" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#5c5c5c">Cause</tspan></text>
-<text x="694" y="176" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#5c5c5c">Fix</tspan></text>
-<text x="46" y="176" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#5c5c5c">//</tspan></text>
-<text x="46" y="206" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">{ </tspan></text>
-<text x="82" y="206" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">"Code works, nobody knows why"</tspan><tspan fill="#141414">,</tspan></text>
-<text x="434" y="206" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">"Me"</tspan><tspan fill="#141414">,</tspan></text>
-<text x="694" y="206" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">"Don't touch it. Ever."</tspan></text>
-<text x="923" y="206" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">},</tspan></text>
-<text x="46" y="236" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">{ </tspan></text>
-<text x="82" y="236" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">"Code breaks, nobody knows why"</tspan><tspan fill="#141414">,</tspan></text>
-<text x="434" y="236" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">"Also me"</tspan><tspan fill="#141414">,</tspan></text>
-<text x="694" y="236" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">"git blame, then quietly realize it was my commit"</tspan></text>
-<text x="1184" y="236" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">},</tspan></text>
-<text x="46" y="266" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">{ </tspan></text>
-<text x="82" y="266" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">""It works on my machine""</tspan><tspan fill="#141414">,</tspan></text>
-<text x="434" y="266" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">"My machine"</tspan><tspan fill="#141414">,</tspan></text>
-<text x="694" y="266" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">"Ship my machine. Charge extra for the cables."</tspan></text>
-<text x="1155" y="266" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">},</tspan></text>
-<text x="46" y="296" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">{ </tspan></text>
-<text x="82" y="296" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">"Sudden fear of rm -rf"</tspan><tspan fill="#141414">,</tspan></text>
-<text x="434" y="296" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">"Experience"</tspan><tspan fill="#141414">,</tspan></text>
-<text x="694" y="296" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">"Therapy (not included)"</tspan></text>
-<text x="933" y="296" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">},</tspan></text>
-<text x="46" y="326" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">{ </tspan></text>
-<text x="82" y="326" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">"Fixed it by restarting"</tspan><tspan fill="#141414">,</tspan></text>
-<text x="434" y="326" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">"Cosmic rays, allegedly"</tspan><tspan fill="#141414">,</tspan></text>
-<text x="694" y="326" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">"Don't write that in the postmortem"</tspan></text>
-<text x="1049" y="326" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">}</tspan></text>
-<text x="22" y="356" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">};</tspan></text>
-<text x="22" y="386" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#141414">}</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="533" viewBox="0 0 1600 533">
+<text x="22.00" y="34.00" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#e11d2e">public class </tspan><tspan fill="#141414">CollateralDamage </tspan><tspan fill="#141414">{</tspan></text>
+<text x="22.00" y="70.75" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#5c5c5c">// Chapter 0x06</tspan></text>
+<text x="22.00" y="102.25" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#5c5c5c">// With great power comes great responsibility.</tspan></text>
+<text x="22.00" y="133.75" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#5c5c5c">// With my code comes a postmortem nobody wants to read.</tspan></text>
+<text x="22.00" y="181.00" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">static final String[][] </tspan><tspan fill="#e11d2e">TABLE </tspan><tspan fill="#141414">= {</tspan></text>
+<text x="100.75" y="220.38" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#5c5c5c">Symptom</tspan></text>
+<text x="562.75" y="220.38" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#5c5c5c">Cause</tspan></text>
+<text x="904.00" y="220.38" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#5c5c5c">Fix</tspan></text>
+<text x="53.50" y="220.38" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#5c5c5c">//</tspan></text>
+<text x="53.50" y="259.75" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">{ </tspan></text>
+<text x="100.75" y="259.75" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#e11d2e">"Code works, nobody knows why"</tspan><tspan fill="#141414">,</tspan></text>
+<text x="562.75" y="259.75" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">"Me"</tspan><tspan fill="#141414">,</tspan></text>
+<text x="904.00" y="259.75" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">"Don't touch it. Ever."</tspan></text>
+<text x="1204.56" y="259.75" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">},</tspan></text>
+<text x="53.50" y="299.12" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">{ </tspan></text>
+<text x="100.75" y="299.12" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#e11d2e">"Code breaks, nobody knows why"</tspan><tspan fill="#141414">,</tspan></text>
+<text x="562.75" y="299.12" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">"Also me"</tspan><tspan fill="#141414">,</tspan></text>
+<text x="904.00" y="299.12" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">"git blame, then quietly realize it was my commit"</tspan></text>
+<text x="1547.12" y="299.12" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">},</tspan></text>
+<text x="53.50" y="338.50" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">{ </tspan></text>
+<text x="100.75" y="338.50" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#e11d2e">""It works on my machine""</tspan><tspan fill="#141414">,</tspan></text>
+<text x="562.75" y="338.50" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">"My machine"</tspan><tspan fill="#141414">,</tspan></text>
+<text x="904.00" y="338.50" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">"Ship my machine. Charge extra for the cables."</tspan></text>
+<text x="1509.06" y="338.50" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">},</tspan></text>
+<text x="53.50" y="377.88" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">{ </tspan></text>
+<text x="100.75" y="377.88" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#e11d2e">"Sudden fear of rm -rf"</tspan><tspan fill="#141414">,</tspan></text>
+<text x="562.75" y="377.88" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">"Experience"</tspan><tspan fill="#141414">,</tspan></text>
+<text x="904.00" y="377.88" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">"Therapy (not included)"</tspan></text>
+<text x="1217.69" y="377.88" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">},</tspan></text>
+<text x="53.50" y="417.25" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">{ </tspan></text>
+<text x="100.75" y="417.25" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#e11d2e">"Fixed it by restarting"</tspan><tspan fill="#141414">,</tspan></text>
+<text x="562.75" y="417.25" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">"Cosmic rays, allegedly"</tspan><tspan fill="#141414">,</tspan></text>
+<text x="904.00" y="417.25" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">"Don't write that in the postmortem"</tspan></text>
+<text x="1369.94" y="417.25" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">}</tspan></text>
+<text x="22.00" y="456.62" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">};</tspan></text>
+<text x="22.00" y="496.00" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#141414">}</tspan></text>
 </svg>
