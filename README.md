@@ -1,9 +1,3 @@
-<div align="center">
-
-<img src="assets/header-wohnung-party-mehr.gif" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked, shown as several party photos in his apartment" />
-
-</div>
-
 <table width="100%">
 <tr>
 <th width="50%"><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /><code>robby.exe</code></th>
@@ -47,6 +41,36 @@
     <img src="assets/code-origin-dark.svg" width="100%" alt="whoami, origin.txt and systemctl status rob" />
   </picture>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
+    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-chart-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/contribution-chart-light.png" />
+    <img src="assets/contribution-chart-dark.png" width="100%" alt="GitHub contributions as a candlestick chart written as Java code" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
+    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
+  </picture>
+</p>
+
+<div align="center">
+
+<img src="assets/header-wohnung-party-mehr.gif" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked, shown as several party photos in his apartment" />
+
+</div>
 
 <p align="center">
   <picture>
