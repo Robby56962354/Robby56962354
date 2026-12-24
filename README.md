@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header-meme-fotos.gif" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked, shown as several photos" />
+<img src="assets/header-wohnung-party.gif" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked, shown as several party photos in his apartment" />
 
 </div>
 
