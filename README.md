@@ -237,18 +237,13 @@
   <img src="assets/meanwhile-universe.png" width="78%" alt="Meanwhile in another another universe..." />
 </p>
 
-<div align="center">
-
-### 🎬 Post-Credits Scene
-
-
-*If my code ever becomes self-aware, please tell it the tests were only a suggestion.*
-
-`while (alive) { code(); break_things(); fix_things(); }` // no exit condition. stack overflow is a personality.
-
-**To be continued...** or segfaulted. We'll see. 🕷️
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pizza-time-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/pizza-time-light.svg" />
+    <img src="assets/pizza-time-dark.svg" alt="// its pizza time" />
+  </picture>
+</p>
 
 <p align="center">
   <img src="assets/pizza-not-geeked.png" width="360" alt="Low-poly Spider-Man crouching over a pizza box, shirt says I'm Not Geeked with Geeked crossed out" />
