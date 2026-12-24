@@ -248,9 +248,9 @@
 </p>
 
 <p align="center">
-  <a href="https://open.spotify.com/playlist/4XSHCAqySlzRQJOLOVw01r"><img src="assets/playlist-spiderman.svg" height="46" alt="Spotify playlist: SpiderMan Brand New Day Style" /></a>
-  <a href="https://open.spotify.com/playlist/4rB2zPxMAy04nivJ2vuRVs"><img src="assets/playlist-no-enemies.svg" height="46" alt="Spotify playlist: You have no enemies" /></a>
-  <a href="https://open.spotify.com/playlist/19vV2UzhqDz6cLph5G0c6p"><img src="assets/playlist-lonely.svg" height="46" alt="Spotify playlist: I am so lonely." /></a>
+  <a href="https://open.spotify.com/playlist/4XSHCAqySlzRQJOLOVw01r"><img src="assets/playlist-spiderman.svg" height="38" alt="Spotify playlist: SpiderMan Brand New Day Style" /></a>
+  <a href="https://open.spotify.com/playlist/4rB2zPxMAy04nivJ2vuRVs"><img src="assets/playlist-no-enemies.svg" height="38" alt="Spotify playlist: You have no enemies" /></a>
+  <a href="https://open.spotify.com/playlist/19vV2UzhqDz6cLph5G0c6p"><img src="assets/playlist-lonely.svg" height="38" alt="Spotify playlist: I am so lonely." /></a>
 </p>
 
 <p align="center">
