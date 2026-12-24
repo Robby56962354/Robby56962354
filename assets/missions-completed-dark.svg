@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1558" height="300" viewBox="0 0 1558 300">
+<text x="18" y="34" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">public class </tspan><tspan fill="#f5f5f5">MissionsCompleted </tspan><tspan fill="#f5f5f5">{</tspan></text>
+<text x="18" y="62" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#8d8d8d">// Chapter 0x04</tspan></text>
+<text x="18" y="86" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#8d8d8d">// Things I built. The bugs are limited-edition.</tspan></text>
+<text x="18" y="122" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#f5f5f5">static final String[] </tspan><tspan fill="#e11d2e">MISSIONS </tspan><tspan fill="#f5f5f5">= {</tspan></text>
+<text x="42" y="154" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">"NexusSpace"</tspan><tspan fill="#f5f5f5">,     </tspan><tspan fill="#8d8d8d">// Notes app with automation. It remembers things. I opened it to remember why I opened it.</tspan></text>
+<text x="42" y="186" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">"Minecraft Mods"</tspan><tspan fill="#f5f5f5">, </tspan><tspan fill="#8d8d8d">// Java mods for Minecraft. Creepers were already explosive. I added a changelog and called it a feature.</tspan></text>
+<text x="42" y="218" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#e11d2e">"Spider-Rice"</tspan><tspan fill="#f5f5f5">     </tspan><tspan fill="#8d8d8d">// My Hyprland setup in Spider-Man style. Took 40 hours. Saves me 3 seconds a day. ROI arrives sometime after the heat death of my SSD.</tspan></text>
+<text x="18" y="248" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#f5f5f5">};</tspan></text>
+<text x="18" y="278" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="16"><tspan fill="#f5f5f5">}</tspan></text>
+</svg>
