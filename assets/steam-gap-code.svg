@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="300" viewBox="0 0 1600 300" role="img" aria-label="terminal joke between Spotify and Steam">
+<rect width="1600" height="300" fill="#0d1117"/>
+<text x="22" y="36" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="22"><tspan fill="#e11d2e">rob@neighborhood:~$</tspan><tspan fill="#f5f5f5"> ./play.sh</tspan></text>
+<text x="22" y="68" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="22"><tspan fill="#e11d2e">[OK]   spotify.service ............... one more song. that was four hours ago.</tspan></text>
+<text x="22" y="100" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="22"><tspan fill="#e11d2e">[OK]   steam.service ................. downloading a game I will not finish.</tspan></text>
+<text x="22" y="132" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="22"><tspan fill="#8d8d8d">[FAIL] sleep.service ................. not found. not a dependency.</tspan></text>
+<text x="22" y="164" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="22"><tspan fill="#e11d2e">[OK]   backlog.exe ................... 246 games installed. finishing them is a side quest.</tspan></text>
+<text x="22" y="196" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="22"><tspan fill="#8d8d8d">[WARN] productivity.service .......... stopped. last seen before the playlist started.</tspan></text>
+<text x="22" y="228" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="22"><tspan fill="#e11d2e">rob@neighborhood:~$</tspan><tspan fill="#f5f5f5"> git commit -m "just one match"</tspan></text>
+<text x="22" y="260" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="22"><tspan fill="#e11d2e">» The match ended. The commit did not.</tspan></text>
+</svg>

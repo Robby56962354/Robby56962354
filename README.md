@@ -264,6 +264,22 @@
 </p>
 
 <p align="center">
+  <img src="assets/steam-gap-code.svg" width="100%" alt="rob@neighborhood:~$ ./play.sh" />
+</p>
+
+<p align="center">
+  <a href="https://steamcommunity.com/profiles/76561198394069448"><img src="assets/badge-steam.svg" alt="Steam" /></a>
+</p>
+
+<p align="center">
+  <a href="https://steamcommunity.com/profiles/76561198394069448"><img src="assets/steam-games.svg" width="100%" alt="Steam: Terraria 205+ Std., DayZ 193+ Std., LEGO® Pirates of the Caribbean 32+ Std., Marvel’s Spider-Man Remastered 24+ Std., Resident Evil Requiem 8+ Std." /></a>
+</p>
+
+<p align="center">
+  <a href="https://steamcommunity.com/profiles/76561198394069448"><img src="assets/steam-profile.svg" width="100%" alt="Steam profile Robby, Level 55, 1,457 items owned, 246 games, 161 DLC, 6 reviews, 127 on wishlist" /></a>
+</p>
+
+<p align="center">
   <img src="assets/meanwhile-universe.png" width="78%" alt="Meanwhile in another another universe..." />
 </p>
 
