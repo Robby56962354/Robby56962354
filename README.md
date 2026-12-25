@@ -280,6 +280,14 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
+    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="assets/meanwhile-universe.png" width="78%" alt="Meanwhile in another another universe..." />
 </p>
 
