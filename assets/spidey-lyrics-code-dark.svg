@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="339" viewBox="0 0 1600 339">
+<text x="22.00" y="36.62" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#e11d2e">public class </tspan><tspan fill="#f5f5f5">SpideyLyrics </tspan><tspan fill="#e11d2e">extends </tspan><tspan fill="#f5f5f5">SpiderMan2 {</tspan></text>
+<text x="22.00" y="73.37" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#8d8d8d">  // Your Spotify lyrics, inside the game, while you swing.</tspan></text>
+<text x="22.00" y="110.12" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#8d8d8d">  // The Daily Bugle calls it vandalism. It is technically an overlay.</tspan></text>
+<text x="22.00" y="146.87" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#e11d2e">  String </tspan><tspan fill="#f5f5f5">type    </tspan><tspan fill="#f5f5f5">= </tspan><tspan fill="#e11d2e">"Mod for Marvel's Spider-Man 2"</tspan><tspan fill="#f5f5f5">;</tspan></text>
+<text x="22.00" y="183.62" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#e11d2e">  String </tspan><tspan fill="#f5f5f5">status  </tspan><tspan fill="#f5f5f5">= </tspan><tspan fill="#e11d2e">"0.1.0 Alpha"</tspan><tspan fill="#f5f5f5">;</tspan></text>
+<text x="22.00" y="220.37" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#e11d2e">  String </tspan><tspan fill="#f5f5f5">runsOn  </tspan><tspan fill="#f5f5f5">= </tspan><tspan fill="#e11d2e">"Linux, Hyprland"</tspan><tspan fill="#f5f5f5">;</tspan></text>
+<text x="22.00" y="257.12" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#e11d2e">  String </tspan><tspan fill="#f5f5f5">release </tspan><tspan fill="#f5f5f5">= </tspan><tspan fill="#e11d2e">"coming soon"</tspan><tspan fill="#f5f5f5">;</tspan></text>
+<text x="22.00" y="293.87" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="21.00"><tspan fill="#f5f5f5">}</tspan></text>
+</svg>

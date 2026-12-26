@@ -79,6 +79,48 @@
 
 <div align="center">
 
+<img src="assets/spidey-lyrics.webp" width="100%" alt="Spider-Man glides over New York in Marvel's Spider-Man 2 while the lyrics appear as big poster words. Spidey-Lyrics, coming soon" />
+
+</div>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/spidey-lyrics-code-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/spidey-lyrics-code-light.svg" />
+    <img src="assets/spidey-lyrics-code-dark.svg" width="100%" alt="public class SpideyLyrics, a mod for Marvel's Spider-Man 2, 0.1.0 Alpha, Linux with Hyprland, coming soon" />
+  </picture>
+</p>
+
+<p align="center"><img src="assets/lyrics-burning.webp" width="100%" alt="Lyrics: Burning the bridge that keeps us. The word BURNING is on fire" /></p>
+
+<p align="center"><img src="assets/lyrics-fearless.webp" width="100%" alt="Lyrics: I'm here and I'm feeling fearless" /></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/spidey-lyrics-features-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/spidey-lyrics-features-light.svg" />
+    <img src="assets/spidey-lyrics-features-dark.svg" width="100%" alt="Follows the song, keeps clear of Spidey, words act it out, quiet in cutscenes, no game files changed" />
+  </picture>
+</p>
+
+<p align="center"><img src="assets/lyrics-web.webp" width="100%" alt="Lyrics: Fixed upon the web" /></p>
+
+<p align="center">
+  <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/Watch_the_trailer-0d0d0d?style=for-the-badge&logo=x&logoColor=e11d2e" alt="Watch the trailer on X" /></a>
+</p>
+
+<p align="center"><sub>Unofficial fan mod, not affiliated with Marvel, Sony, Insomniac Games, Nixxes or Spotify. Song in the clips: <a href="https://ncs.io/fearless2">Lost Sky x Chris Linton - Fearless Pt. II [NCS Release]</a></sub></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
+    <img src="assets/trenner-rot-dark.svg" width="100%" alt="red divider line" />
+  </picture>
+</p>
+
+<div align="center">
+
 <img src="assets/header-wohnung-party-mehr.gif" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked, shown as several party photos in his apartment" />
 
 </div>
