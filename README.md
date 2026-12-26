@@ -113,18 +113,15 @@
 
 <p align="center"><img src="assets/lyrics-web.webp" width="100%" alt="Lyrics: Fixed upon the web" /></p>
 
-<br />
+<p align="center"><img src="assets/abstand.svg" width="100%" alt="" /></p>
 
 <p align="center">
   <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/Watch_the_trailer-0d0d0d?style=for-the-badge&logo=x&logoColor=e11d2e" alt="Watch the trailer on X" /></a>
 </p>
 
-<br />
-
 <p align="center"><sub>Unofficial fan mod, not affiliated with Marvel, Sony, Insomniac Games, Nixxes or Spotify. Song in the clips: <a href="https://ncs.io/fearless2">Lost Sky x Chris Linton - Fearless Pt. II [NCS Release]</a></sub></p>
 
-<br />
-<br />
+<p align="center"><img src="assets/abstand.svg" width="100%" alt="" /></p>
 
 <p align="center">
   <picture>
@@ -134,8 +131,7 @@
   </picture>
 </p>
 
-<br />
-<br />
+<p align="center"><img src="assets/abstand.svg" width="100%" alt="" /></p>
 
 <div align="center">
 
