@@ -92,7 +92,7 @@
 </p>
 
 <p align="center">
-  <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/Watch_the_trailer-0d0d0d?style=for-the-badge&logo=x&logoColor=e11d2e" alt="Watch the trailer on X" /></a>
+  <a href="https://x.com/Robby56962354"><img src="assets/badge-trailer.svg" alt="Watch the trailer on X" /></a>
 </p>
 
 <p align="center"><sub>Unofficial fan mod, not affiliated with Marvel, Sony, Insomniac Games, Nixxes or Spotify. Song in the clips: <a href="https://ncs.io/fearless2">Lost Sky x Chris Linton - Fearless Pt. II [NCS Release]</a></sub></p>
