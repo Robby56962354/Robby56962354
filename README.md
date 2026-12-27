@@ -6,7 +6,7 @@
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/portrait-v5.svg" width="100%" alt="Animated ASCII portrait of Robby in a hood and mask" />
+<img src="assets/portrait-v6.svg" width="100%" alt="Animated ASCII portrait of Robby in a hood and mask" />
 
 </td>
 <td width="50%" valign="top">
@@ -57,7 +57,7 @@
 
 <div align="center">
 
-<img src="assets/arch-system-webware.gif" width="100%" alt="Robby's Arch system, Webware 1.5.0 Alpha, release 2027" />
+<img src="assets/arch-system-webware.avif" width="100%" alt="Robby's Arch system, Webware 1.5.0 Alpha, release 2027" />
 
 </div>
 
@@ -111,7 +111,7 @@
 
 <div align="center">
 
-<img src="assets/header-wohnung-party-mehr.gif" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked, shown as several party photos in his apartment" />
+<img src="assets/header-wohnung-party-mehr.avif" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked, shown as several party photos in his apartment" />
 
 </div>
 
