@@ -77,17 +77,9 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/spidey-lyrics-title-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/spidey-lyrics-title-light.svg" />
-    <img src="assets/spidey-lyrics-title-dark.svg" width="100%" alt="New mod: Spidey-Lyrics for Marvel's Spider-Man 2. Your Spotify lyrics, live in the game while you swing" />
-  </picture>
-</p>
-
 <div align="center">
 
-<img src="assets/spidey-lyrics.webp" width="100%" alt="Spider-Man glides over New York in Marvel's Spider-Man 2 while the lyrics appear as big poster words. Spidey-Lyrics, coming soon" />
+<img src="assets/spidey-lyrics-mod.avif" width="100%" alt="Spidey-Lyrics, a new mod for Marvel's Spider-Man 2: your Spotify lyrics live in the game while you swing. Coming soon" />
 
 </div>
 
@@ -98,22 +90,6 @@
     <img src="assets/spidey-lyrics-code-dark.svg" width="100%" alt="public class SpideyLyrics, a mod for Marvel's Spider-Man 2, 0.1.0 Alpha, Linux with Hyprland, coming soon" />
   </picture>
 </p>
-
-<p align="center"><img src="assets/lyrics-burning.webp" width="100%" alt="Lyrics: Burning the bridge that keeps us. The word BURNING is on fire" /></p>
-
-<p align="center"><img src="assets/lyrics-fearless.webp" width="100%" alt="Lyrics: I'm here and I'm feeling fearless" /></p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/spidey-lyrics-features-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/spidey-lyrics-features-light.svg" />
-    <img src="assets/spidey-lyrics-features-dark.svg" width="100%" alt="Follows the song, keeps clear of Spidey, words act it out, quiet in cutscenes, no game files changed" />
-  </picture>
-</p>
-
-<p align="center"><img src="assets/lyrics-web.webp" width="100%" alt="Lyrics: Fixed upon the web" /></p>
-
-<p align="center"><img src="assets/abstand.svg" width="100%" alt="" /></p>
 
 <p align="center">
   <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/Watch_the_trailer-0d0d0d?style=for-the-badge&logo=x&logoColor=e11d2e" alt="Watch the trailer on X" /></a>
