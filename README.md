@@ -217,7 +217,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-progress-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-progress-light.svg" /><img src="assets/skill-progress-dark.svg" width="100%" alt="Level 23, strengths, time played and top 8 skills" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-progress-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-progress-light.svg" /><img src="assets/skill-progress-dark.svg" width="100%" alt="Level 23, strengths and top 8 skills" /></picture>
 </p>
 
 <table width="100%">
