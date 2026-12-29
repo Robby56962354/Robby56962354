@@ -217,12 +217,47 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/skill-progress-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/skill-progress-light.svg" />
-    <img src="assets/skill-progress-light.svg" width="100%" alt="Skill Progress" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-progress-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-progress-light.svg" /><img src="assets/skill-progress-dark.svg" width="100%" alt="Level 23, strengths, time played and top 8 skills" /></picture>
 </p>
+
+<table width="100%">
+<thead>
+<tr>
+<td width="50%" valign="top">
+<picture><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /></picture>
+<details open>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-button-hardware-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-button-hardware-light.svg" /><img src="assets/skill-button-hardware-dark.svg" width="85%" align="middle" alt="Hardware" /></picture></summary>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-hardware-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-hardware-light.svg" /><img src="assets/skill-hardware-dark.svg" width="100%" alt="Hardware skills" /></picture>
+</details>
+</td>
+<td width="50%" valign="top">
+<picture><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /></picture>
+<details open>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-button-editing-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-button-editing-light.svg" /><img src="assets/skill-button-editing-dark.svg" width="85%" align="middle" alt="Video &amp; Photo Editing" /></picture></summary>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-editing-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-editing-light.svg" /><img src="assets/skill-editing-dark.svg" width="100%" alt="Video &amp; Photo Editing skills" /></picture>
+</details>
+</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="50%" valign="top">
+<picture><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /></picture>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-button-everyday-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-button-everyday-light.svg" /><img src="assets/skill-button-everyday-dark.svg" width="85%" align="middle" alt="Everyday" /></picture></summary>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-everyday-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-everyday-light.svg" /><img src="assets/skill-everyday-dark.svg" width="100%" alt="Everyday skills" /></picture>
+</details>
+</td>
+<td width="50%" valign="top">
+<picture><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /></picture>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-button-programming-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-button-programming-light.svg" /><img src="assets/skill-button-programming-dark.svg" width="85%" align="middle" alt="Programming" /></picture></summary>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-programming-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-programming-light.svg" /><img src="assets/skill-programming-dark.svg" width="100%" alt="Programming skills" /></picture>
+</details>
+</td>
+</tr>
+</tbody>
+</table>
 
 <p align="center">
   <picture>

@@ -1,0 +1,24 @@
+name: Level up
+
+# Checks on the 1st of every month, so a missed run in November is caught up later.
+on:
+  schedule:
+    - cron: "17 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  level-up:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/level_up.py
+      - name: Commit if the level changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "Robby"
+          git config user.email "187441773+Robby56962354@users.noreply.github.com"
+          git commit -am "Level up"
+          git push
