@@ -186,30 +186,6 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ai-line-edits-title-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/ai-line-edits-title-light.svg" />
-    <img src="assets/ai-line-edits-title-dark.svg" width="100%" alt="AI Line Edits as Java code" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ai-line-edits-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/ai-line-edits-light.svg" />
-    <img src="assets/ai-line-edits-light.svg" width="100%" alt="AI line edits: 79,403, Stand 24.12.2026" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/skill-progress-title-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/skill-progress-title-light.svg" />
     <img src="assets/skill-progress-title-dark.svg" width="100%" alt="Bonus Level Skill Progress as Java code" />
