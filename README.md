@@ -55,6 +55,32 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/web-shooters-title-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/web-shooters-title-light.svg" />
+    <img src="assets/web-shooters-title-dark.svg" width="100%" alt="Chapter 0x02 Web-Shooters as Java code" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-progress-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-progress-light.svg" /><img src="assets/skill-progress-dark.svg" width="100%" alt="Level 23, 49 skills in four areas: Programming, Everyday, Photo &amp; Video, Hardware" /></picture>
+</p>
+
+<details>
+<summary><samp>All 49 skills</samp></summary>
+<br />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-list-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-list-light.svg" /><img src="assets/skill-list-dark.svg" width="100%" alt="All 49 skills: HTML 75%, Cursor 55%, CSS 50%, Java 45%, JavaScript 40%, Git 40%, Netlify 35%, Minecraft Modding 30%, DNS &amp; Domains 30%, Python 25%, Zsh/Shell 25%, PowerShell 25%, Rust 10%, C++ 5%, Swift 5%, Blood 3%, Claude 70%, Obsidian 65%, Gemini 60%, Hyprland 60%, AI Agents 50%, Windows 50%, Grok Bots 40%, OpenClaw 35%, Arch Linux 35%, Local AI 30%, Suno 30%, ChatGPT 25%, macOS 20%, Kali Linux 20%, Grok 15%, Picsart 78%, Lightroom 70%, Canva 65%, Adobe Express 60%, CapCut 60%, Photography 55%, Premiere Pro 55%, Photoshop 40%, After Effects 35%, Blender 15%, PC Building 45%, Hardware Repair 30%, Server-Setup 30%, Overclocking 25%, Console Modding 15%, Arduino 15%, Raspberry Pi 15%, Robotics 10%" /></picture>
+</details>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
+    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
+  </picture>
+</p>
+
 <div align="center">
 
 <img src="assets/arch-system-webware.avif" width="100%" alt="Robby's Arch system, Webware 1.5.0 Alpha, release 2027" />
@@ -127,7 +153,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/code-lair-title-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/code-lair-title-light.svg" />
-    <img src="assets/code-lair-title-dark.svg" width="100%" alt="Chapter 0x02 The Lair as Java code" />
+    <img src="assets/code-lair-title-dark.svg" width="100%" alt="Chapter 0x03 The Lair as Java code" />
   </picture>
 </p>
 
@@ -138,32 +164,6 @@
     <img src="assets/code-lair-dark.svg" width="100%" alt="fastfetch" />
   </picture>
 </p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/web-shooters-title-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/web-shooters-title-light.svg" />
-    <img src="assets/web-shooters-title-dark.svg" width="100%" alt="Chapter 0x03 Web-Shooters as Java code" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-progress-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-progress-light.svg" /><img src="assets/skill-progress-dark.svg" width="100%" alt="Level 23, 49 skills in four areas: Programming, Everyday, Photo &amp; Video, Hardware" /></picture>
-</p>
-
-<details>
-<summary><samp>All 49 skills</samp></summary>
-<br />
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-list-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-list-light.svg" /><img src="assets/skill-list-dark.svg" width="100%" alt="All 49 skills: HTML 75%, Cursor 55%, CSS 50%, Java 45%, JavaScript 40%, Git 40%, Netlify 35%, Minecraft Modding 30%, DNS &amp; Domains 30%, Python 25%, Zsh/Shell 25%, PowerShell 25%, Rust 10%, C++ 5%, Swift 5%, Blood 3%, Claude 70%, Obsidian 65%, Gemini 60%, Hyprland 60%, AI Agents 50%, Windows 50%, Grok Bots 40%, OpenClaw 35%, Arch Linux 35%, Local AI 30%, Suno 30%, ChatGPT 25%, macOS 20%, Kali Linux 20%, Grok 15%, Picsart 78%, Lightroom 70%, Canva 65%, Adobe Express 60%, CapCut 60%, Photography 55%, Premiere Pro 55%, Photoshop 40%, After Effects 35%, Blender 15%, PC Building 45%, Hardware Repair 30%, Server-Setup 30%, Overclocking 25%, Console Modding 15%, Arduino 15%, Raspberry Pi 15%, Robotics 10%" /></picture>
-</details>
 
 <p align="center">
   <picture>
