@@ -20,7 +20,7 @@ def replace(path, pairs):
 
 for theme in ("dark", "light"):
     replace(root / "assets" / f"skill-progress-{theme}.svg", [
-        (r'(font-size="62"[^>]*>)\d+(</text>)', rf"\g<1>{level}\g<2>"),
+        (r"Level \d+<", f"Level {level}<"),
         (r"next level: Nov \d{4}", f"next level: Nov {2004 + level}"),
     ])
 replace(root / "README.md", [(r'alt="Level \d+,', f'alt="Level {level},')])

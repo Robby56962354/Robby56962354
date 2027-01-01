@@ -193,47 +193,14 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-progress-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-progress-light.svg" /><img src="assets/skill-progress-dark.svg" width="100%" alt="Level 23, strengths and top 8 skills" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-progress-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-progress-light.svg" /><img src="assets/skill-progress-dark.svg" width="100%" alt="Level 23, 49 skills in four areas: Programming, Everyday, Photo &amp; Video, Hardware" /></picture>
 </p>
 
-<table width="100%">
-<thead>
-<tr>
-<td width="50%" valign="top">
-<picture><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /></picture>
-<details open>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-button-hardware-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-button-hardware-light.svg" /><img src="assets/skill-button-hardware-dark.svg" width="85%" align="middle" alt="Hardware" /></picture></summary>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-hardware-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-hardware-light.svg" /><img src="assets/skill-hardware-dark.svg" width="100%" alt="Hardware skills" /></picture>
-</details>
-</td>
-<td width="50%" valign="top">
-<picture><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /></picture>
-<details open>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-button-editing-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-button-editing-light.svg" /><img src="assets/skill-button-editing-dark.svg" width="85%" align="middle" alt="Video &amp; Photo Editing" /></picture></summary>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-editing-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-editing-light.svg" /><img src="assets/skill-editing-dark.svg" width="100%" alt="Video &amp; Photo Editing skills" /></picture>
-</details>
-</td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td width="50%" valign="top">
-<picture><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /></picture>
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-button-everyday-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-button-everyday-light.svg" /><img src="assets/skill-button-everyday-dark.svg" width="85%" align="middle" alt="Everyday" /></picture></summary>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-everyday-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-everyday-light.svg" /><img src="assets/skill-everyday-dark.svg" width="100%" alt="Everyday skills" /></picture>
+<summary><samp>All 49 skills</samp></summary>
+<br />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-list-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-list-light.svg" /><img src="assets/skill-list-dark.svg" width="100%" alt="All 49 skills: HTML 75%, Cursor 55%, CSS 50%, Java 45%, JavaScript 40%, Git 40%, Netlify 35%, Minecraft Modding 30%, DNS &amp; Domains 30%, Python 25%, Zsh/Shell 25%, PowerShell 25%, Rust 10%, C++ 5%, Swift 5%, Blood 3%, Claude 70%, Obsidian 65%, Gemini 60%, Hyprland 60%, AI Agents 50%, Windows 50%, Grok Bots 40%, OpenClaw 35%, Arch Linux 35%, Local AI 30%, Suno 30%, ChatGPT 25%, macOS 20%, Kali Linux 20%, Grok 15%, Picsart 78%, Lightroom 70%, Canva 65%, Adobe Express 60%, CapCut 60%, Photography 55%, Premiere Pro 55%, Photoshop 40%, After Effects 35%, Blender 15%, PC Building 45%, Hardware Repair 30%, Server-Setup 30%, Overclocking 25%, Console Modding 15%, Arduino 15%, Raspberry Pi 15%, Robotics 10%" /></picture>
 </details>
-</td>
-<td width="50%" valign="top">
-<picture><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /></picture>
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-button-programming-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-button-programming-light.svg" /><img src="assets/skill-button-programming-dark.svg" width="85%" align="middle" alt="Programming" /></picture></summary>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-programming-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-programming-light.svg" /><img src="assets/skill-programming-dark.svg" width="100%" alt="Programming skills" /></picture>
-</details>
-</td>
-</tr>
-</tbody>
-</table>
 
 <p align="center">
   <picture>
