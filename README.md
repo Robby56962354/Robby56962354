@@ -1,3 +1,19 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-log-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-log-light.svg" />
+    <img src="assets/quest-log-dark.svg" width="100%" alt="Quest log: Who I am, What I can do, What I build, What is still open, Music, Games, Contact" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-1-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-1-light.svg" />
+    <img src="assets/quest-1-dark.svg" width="100%" alt="Quest 1: Who I am" />
+  </picture>
+</p>
+
 <table width="100%">
 <tr>
 <th width="50%"><img align="left" src="assets/spacer.svg" width="600" height="1" alt="" /><code>robby.exe</code></th>
@@ -25,41 +41,17 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-whoami-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-whoami-light.svg" />
+    <img src="assets/quest-whoami-dark.svg" width="100%" alt="whoami and fastfetch" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bite-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/bite-light.svg" />
-    <img src="assets/bite-dark.svg" width="100%" alt="Chapter 0x01 The Bite as Java code" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/code-origin-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/code-origin-light.svg" />
-    <img src="assets/code-origin-dark.svg" width="100%" alt="whoami, origin.txt and systemctl status rob" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/web-shooters-title-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/web-shooters-title-light.svg" />
-    <img src="assets/web-shooters-title-dark.svg" width="100%" alt="Chapter 0x02 Web-Shooters as Java code" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-2-light.svg" />
+    <img src="assets/quest-2-dark.svg" width="100%" alt="Quest 2: What I can do" />
   </picture>
 </p>
 
@@ -75,45 +67,30 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
-  </picture>
-</p>
-
-<div align="center">
-
-<img src="assets/arch-system-webware.avif" width="100%" alt="Robby's Arch system, Webware 1.5.0 Alpha, release 2027" />
-
-</div>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/webware-code-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/webware-code-light.svg" />
-    <img src="assets/webware-code-dark.svg" width="100%" alt="public class Webware, Robby's own system, 1.5.0 Alpha, release 2027" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-levelup-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-levelup-light.svg" />
+    <img src="assets/quest-levelup-dark.svg" width="100%" alt="levelUp: google it, commit, repeat" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-3-light.svg" />
+    <img src="assets/quest-3-dark.svg" width="100%" alt="Quest 3: What I build" />
   </picture>
 </p>
 
-<div align="center">
-
-<img src="assets/spidey-lyrics-mod.avif" width="100%" alt="Spidey-Lyrics, a new mod for Marvel's Spider-Man 2: your Spotify lyrics live in the game while you swing. Coming soon" />
-
-</div>
+<p align="center">
+  <img src="assets/arch-system-webware.avif" width="49%" alt="Robby's Arch system, Webware 1.5.0 Alpha, release 2027" />
+  <img src="assets/spidey-lyrics-mod.avif" width="49%" alt="Spidey-Lyrics, a new mod for Marvel's Spider-Man 2: your Spotify lyrics live in the game while you swing. Coming soon" />
+</p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/spidey-lyrics-code-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/spidey-lyrics-code-light.svg" />
-    <img src="assets/spidey-lyrics-code-dark.svg" width="100%" alt="public class SpideyLyrics, a mod for Marvel's Spider-Man 2, 0.1.0 Alpha, Linux with Hyprland, coming soon" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-builds-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-builds-light.svg" />
+    <img src="assets/quest-builds-dark.svg" width="100%" alt="Builds: Webware, Spidey-Lyrics, NexusSpace, Minecraft Mods, Spider-Rice" />
   </picture>
 </p>
 
@@ -123,116 +100,32 @@
 
 <p align="center"><sub>Unofficial fan mod, not affiliated with Marvel, Sony, Insomniac Games, Nixxes or Spotify. Song in the clips: <a href="https://ncs.io/fearless2">Lost Sky x Chris Linton - Fearless Pt. II [NCS Release]</a></sub></p>
 
-<p align="center"><img src="assets/abstand.svg" width="100%" alt="" /></p>
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-dark.svg" width="100%" alt="red divider line" />
-  </picture>
+  <img src="assets/header-wohnung-party-mehr.avif" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked, shown as several party photos in his apartment" />
 </p>
 
-<p align="center"><img src="assets/abstand.svg" width="100%" alt="" /></p>
-
-<div align="center">
-
-<img src="assets/header-wohnung-party-mehr.avif" width="100%" alt="Spider-Man wearing a shirt that says I'm Not Geeked, shown as several party photos in his apartment" />
-
-</div>
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-4-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-4-light.svg" />
+    <img src="assets/quest-4-dark.svg" width="100%" alt="Quest 4: What is still open" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/code-lair-title-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/code-lair-title-light.svg" />
-    <img src="assets/code-lair-title-dark.svg" width="100%" alt="Chapter 0x03 The Lair as Java code" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-cases-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-cases-light.svg" />
+    <img src="assets/quest-cases-dark.svg" width="100%" alt="Open cases" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/code-lair-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/code-lair-light.svg" />
-    <img src="assets/code-lair-dark.svg" width="100%" alt="fastfetch" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-5-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-5-light.svg" />
+    <img src="assets/quest-5-dark.svg" width="100%" alt="Quest 5: Music" />
   </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/missions-completed-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/missions-completed-light.svg" />
-    <img src="assets/missions-completed-light.svg" width="100%" alt="Chapter 0x04 Missions Completed as Java code" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/open-cases-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/open-cases-light.svg" />
-    <img src="assets/open-cases-light.svg" width="100%" alt="Chapter 0x05 Open Cases as Java code" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/collateral-damage-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/collateral-damage-light.svg" />
-    <img src="assets/collateral-damage-light.svg" width="100%" alt="Chapter 0x06 Collateral Damage as Java code" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/spider-signal-title-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/spider-signal-title-light.svg" />
-    <img src="assets/spider-signal-title-dark.svg" width="100%" alt="Chapter 0x07 Spider-Signal as Java code" />
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/X-0d0d0d?style=for-the-badge&logo=x&logoColor=e11d2e" alt="X" /></a>
-  <a href="https://www.instagram.com/roberto.senchiu/"><img src="https://img.shields.io/badge/Instagram-0d0d0d?style=for-the-badge&logo=instagram&logoColor=e11d2e" alt="Instagram" /></a>
-  <a href="https://de.pinterest.com/Roberto_Senchiu/"><img src="https://img.shields.io/badge/Pinterest-0d0d0d?style=for-the-badge&logo=pinterest&logoColor=e11d2e" alt="Pinterest" /></a>
 </p>
 
 <table>
@@ -245,14 +138,18 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-6-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-6-light.svg" />
+    <img src="assets/quest-6-dark.svg" width="100%" alt="Quest 6: Games" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="assets/steam-gap-code.svg" width="100%" alt="rob@neighborhood:~$ ./play.sh" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-games-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-games-light.svg" />
+    <img src="assets/quest-games-dark.svg" width="100%" alt="Backlog: steam.service, backlog.exe, sleep.service, productivity.service" />
+  </picture>
 </p>
 
 <p align="center">
@@ -264,7 +161,29 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-match-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-match-light.svg" />
+    <img src="assets/quest-match-dark.svg" width="100%" alt="oneMoreMatch always returns true" />
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://steamcommunity.com/profiles/76561198394069448"><img src="assets/steam-profile.svg" width="100%" alt="Steam profile Robby, Level 55, 1,457 items owned, 246 games, 161 DLC, 6 reviews, 127 on wishlist" /></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quest-7-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/quest-7-light.svg" />
+    <img src="assets/quest-7-dark.svg" width="100%" alt="Quest 7: Contact" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://x.com/Robby56962354"><img src="https://img.shields.io/badge/X-0d0d0d?style=for-the-badge&logo=x&logoColor=e11d2e" alt="X" /></a>
+  <a href="https://www.instagram.com/roberto.senchiu/"><img src="https://img.shields.io/badge/Instagram-0d0d0d?style=for-the-badge&logo=instagram&logoColor=e11d2e" alt="Instagram" /></a>
+  <a href="https://de.pinterest.com/Roberto_Senchiu/"><img src="https://img.shields.io/badge/Pinterest-0d0d0d?style=for-the-badge&logo=pinterest&logoColor=e11d2e" alt="Pinterest" /></a>
 </p>
 
 <p align="center">

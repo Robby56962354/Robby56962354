@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="196" viewBox="0 0 888 196" font-family="DejaVu Sans Mono, monospace">
+<text x="0" y="24" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#141414">static final String[] </tspan><tspan fill="#e11d2e">BUILDS </tspan><tspan fill="#141414">= {</tspan></text>
+<text x="0" y="52" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "Webware"</tspan><tspan fill="#141414">,         </tspan><tspan fill="#5c5c5c">// My own Arch Linux system. 1.5.0 Alpha, release 2027.</tspan></text>
+<text x="0" y="78" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "Spidey-Lyrics"</tspan><tspan fill="#141414">,   </tspan><tspan fill="#5c5c5c">// Mod for Marvel's Spider-Man 2. 0.1.0 Alpha, coming soon.</tspan></text>
+<text x="0" y="104" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "NexusSpace"</tspan><tspan fill="#141414">,      </tspan><tspan fill="#5c5c5c">// A notes app. I use it to remember which project I abandoned.</tspan></text>
+<text x="0" y="130" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "Minecraft Mods"</tspan><tspan fill="#141414">,  </tspan><tspan fill="#5c5c5c">// Creepers explode. My builds explode more politely.</tspan></text>
+<text x="0" y="156" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "Spider-Rice"</tspan><tspan fill="#141414">      </tspan><tspan fill="#5c5c5c">// 40 hours of setup to save 3 seconds a day.</tspan></text>
+<text x="0" y="182" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#141414">};</tspan></text>
+</svg>

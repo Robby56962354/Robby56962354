@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="196" viewBox="0 0 888 196" font-family="DejaVu Sans Mono, monospace">
+<text x="0" y="24" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#f5f5f5">static final String[] </tspan><tspan fill="#e11d2e">CASES </tspan><tspan fill="#f5f5f5">= {</tspan></text>
+<text x="0" y="52" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "Teach AI to do my job"</tspan><tspan fill="#f5f5f5">,          </tspan><tspan fill="#8d8d8d">// [x] done</tspan></text>
+<text x="0" y="78" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "Center a div on the first try"</tspan><tspan fill="#f5f5f5">,  </tspan><tspan fill="#8d8d8d">// [ ] still open</tspan></text>
+<text x="0" y="104" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "Code works, nobody knows why"</tspan><tspan fill="#f5f5f5">,   </tspan><tspan fill="#8d8d8d">// Don't touch it. Ever.</tspan></text>
+<text x="0" y="130" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "It works on my machine"</tspan><tspan fill="#f5f5f5">,         </tspan><tspan fill="#8d8d8d">// Ship my machine. Charge extra for the cables.</tspan></text>
+<text x="0" y="156" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "Sudden fear of rm -rf"</tspan><tspan fill="#f5f5f5">           </tspan><tspan fill="#8d8d8d">// Therapy (not included).</tspan></text>
+<text x="0" y="182" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#f5f5f5">};</tspan></text>
+</svg>

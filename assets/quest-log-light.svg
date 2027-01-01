@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="244" viewBox="0 0 888 244" font-family="DejaVu Sans Mono, monospace">
+<path d="M.5 .5H887.5V243.5H.5Z" fill="none" stroke="#d1d9e0" shape-rendering="crispEdges"/><rect width="4" height="244" fill="#e11d2e"/>
+<text x="28" y="36" xml:space="preserve" font-size="15" text-anchor="start" font-weight="normal"><tspan fill="#141414" font-weight="bold">QUEST LOG</tspan></text>
+<text x="28" y="66" xml:space="preserve" font-size="15" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">[x] </tspan><tspan fill="#141414">Who I am                  </tspan><tspan fill="#5c5c5c">done</tspan></text>
+<text x="28" y="92" xml:space="preserve" font-size="15" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">[x] </tspan><tspan fill="#141414">What I can do             </tspan><tspan fill="#5c5c5c">level 23</tspan></text>
+<text x="28" y="118" xml:space="preserve" font-size="15" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">[ ] </tspan><tspan fill="#141414">What I build              </tspan><tspan fill="#5c5c5c">in progress</tspan></text>
+<text x="28" y="144" xml:space="preserve" font-size="15" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">[ ] </tspan><tspan fill="#141414">What is still open        </tspan><tspan fill="#5c5c5c">open</tspan></text>
+<text x="28" y="170" xml:space="preserve" font-size="15" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">[ ] </tspan><tspan fill="#141414">Music                     </tspan><tspan fill="#5c5c5c">on repeat</tspan></text>
+<text x="28" y="196" xml:space="preserve" font-size="15" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">[ ] </tspan><tspan fill="#141414">Games                     </tspan><tspan fill="#5c5c5c">side quest</tspan></text>
+<text x="28" y="222" xml:space="preserve" font-size="15" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">[ ] </tspan><tspan fill="#141414">Contact                   </tspan><tspan fill="#5c5c5c">say hi</tspan></text>
+</svg>

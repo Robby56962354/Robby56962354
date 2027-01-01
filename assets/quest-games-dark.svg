@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="170" viewBox="0 0 888 170" font-family="DejaVu Sans Mono, monospace">
+<text x="0" y="24" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#f5f5f5">static final String[] </tspan><tspan fill="#e11d2e">BACKLOG </tspan><tspan fill="#f5f5f5">= {</tspan></text>
+<text x="0" y="52" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "steam.service"</tspan><tspan fill="#f5f5f5">,         </tspan><tspan fill="#8d8d8d">// Downloading a game I will not finish.</tspan></text>
+<text x="0" y="78" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "backlog.exe"</tspan><tspan fill="#f5f5f5">,           </tspan><tspan fill="#8d8d8d">// 246 games installed. Finishing them is a side quest.</tspan></text>
+<text x="0" y="104" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "sleep.service"</tspan><tspan fill="#f5f5f5">,         </tspan><tspan fill="#8d8d8d">// Not found. Not a dependency.</tspan></text>
+<text x="0" y="130" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  "productivity.service"</tspan><tspan fill="#f5f5f5">   </tspan><tspan fill="#8d8d8d">// Stopped. Last seen before the playlist started.</tspan></text>
+<text x="0" y="156" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#f5f5f5">};</tspan></text>
+</svg>

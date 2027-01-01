@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="116" viewBox="0 0 888 116" font-family="DejaVu Sans Mono, monospace">
+<text x="0" y="24" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">static void </tspan><tspan fill="#141414">levelUp() {</tspan></text>
+<text x="0" y="50" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#141414">  googleIt(</tspan><tspan fill="#e11d2e">"how to center a div"</tspan><tspan fill="#141414">);  </tspan><tspan fill="#5c5c5c">// again</tspan></text>
+<text x="0" y="76" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#141414">  commit(</tspan><tspan fill="#e11d2e">"fix typo"</tspan><tspan fill="#141414">);               </tspan><tspan fill="#5c5c5c">// XP gained slowly, one commit at a time.</tspan></text>
+<text x="0" y="102" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#141414">}</tspan></text>
+</svg>

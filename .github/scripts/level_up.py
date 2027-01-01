@@ -23,5 +23,6 @@ for theme in ("dark", "light"):
         (r"Level \d+<", f"Level {level}<"),
         (r"next level: Nov \d{4}", f"next level: Nov {2004 + level}"),
     ])
+    replace(root / "assets" / f"quest-log-{theme}.svg", [(r">level \d+<", f">level {level}<")])
 replace(root / "README.md", [(r'alt="Level \d+,', f'alt="Level {level},')])
 print(f"Level {level}")

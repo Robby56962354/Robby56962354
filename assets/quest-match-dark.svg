@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="116" viewBox="0 0 888 116" font-family="DejaVu Sans Mono, monospace">
+<text x="0" y="24" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">static boolean </tspan><tspan fill="#f5f5f5">oneMoreMatch() {</tspan></text>
+<text x="0" y="50" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#f5f5f5">  commit(</tspan><tspan fill="#e11d2e">"just one match"</tspan><tspan fill="#f5f5f5">);  </tspan><tspan fill="#8d8d8d">// That was the plan.</tspan></text>
+<text x="0" y="76" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#e11d2e">  return </tspan><tspan fill="#f5f5f5">true;               </tspan><tspan fill="#8d8d8d">// Always.</tspan></text>
+<text x="0" y="102" xml:space="preserve" font-size="14" text-anchor="start" font-weight="normal"><tspan fill="#f5f5f5">}</tspan></text>
+</svg>
