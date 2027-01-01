@@ -156,43 +156,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/skill-badges.svg" width="100%" alt="Skills: Python, JavaScript, Java, C++, Rust, Swift, HTML5, CSS3, Netlify, Git, Cursor, Zsh/Shell, Obsidian, Hyprland, Server-Setup, Raspberry Pi, Arch Linux, Kali Linux, macOS, Robotics, Claude, AI Agents, ChatGPT, Grok, OpenClaw, Grok Bots, Gemini, Photoshop, Canva, Picsart, Lightroom, Premiere Pro, Adobe Express, After Effects, Blender" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/missions-completed-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/missions-completed-light.svg" />
-    <img src="assets/missions-completed-light.svg" width="100%" alt="Chapter 0x04 Missions Completed as Java code" />
-  </picture>
-</p>
-
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
-    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/skill-progress-title-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/skill-progress-title-light.svg" />
-    <img src="assets/skill-progress-title-dark.svg" width="100%" alt="Bonus Level Skill Progress as Java code" />
-  </picture>
-</p>
-
-<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-progress-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/skill-progress-light.svg" /><img src="assets/skill-progress-dark.svg" width="100%" alt="Level 23, 49 skills in four areas: Programming, Everyday, Photo &amp; Video, Hardware" /></picture>
 </p>
 
@@ -212,12 +175,27 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/missions-completed-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/missions-completed-light.svg" />
+    <img src="assets/missions-completed-light.svg" width="100%" alt="Chapter 0x04 Missions Completed as Java code" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/trenner-rot-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/trenner-rot-light.svg" />
+    <img src="assets/trenner-rot-light.svg" width="100%" alt="red divider line" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/open-cases-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/open-cases-light.svg" />
     <img src="assets/open-cases-light.svg" width="100%" alt="Chapter 0x05 Open Cases as Java code" />
   </picture>
 </p>
-
 
 <p align="center">
   <picture>
